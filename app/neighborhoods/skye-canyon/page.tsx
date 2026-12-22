@@ -20,7 +20,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/neighborhoods/skye-canyon",
   title: "Skye Canyon Real Estate | Northwest Las Vegas",
   description:
-    "Find Skye Canyon homes with Dr. Jan Duffy. Register at Suite 100 before any northwest builder row. January 2026 median $550K. Call (702) 500-1955.",
+    "Find Skye Canyon homes with Dr. Jan Duffy. Register at our office before any northwest builder row. January 2026 median $550K. Call (702) 500-1955.",
   keywords: [
     "Berkshire Hathaway HomeServices Skye Canyon",
     "Skye Canyon homes for sale",
@@ -43,7 +43,7 @@ export default function SkyeCanyonPage() {
             <HeadingPhoto path="/neighborhoods/skye-canyon" />
 
             <p className="text-xl text-slate-600">
-              Register at Suite 100, then Skye Center and Floyd Lamb on a 20–25
+              Register at our office, then Skye Center and Floyd Lamb on a 20–25
               minute northwest clock with{" "}
               Dr. Jan Duffy.
             </p>
@@ -105,7 +105,7 @@ export default function SkyeCanyonPage() {
                 master-planned living. This 1,700-acre community in northwest
                 Las Vegas sits next to Floyd Lamb Park with Skye Center as the
                 rec campus. Dr. Jan Duffy
-                registers you at Suite 100 before the first model row so builder
+                registers you at our office before the first model row so builder
                 tours stay on one northwest clock.
               </p>
               <p>
@@ -167,7 +167,7 @@ export default function SkyeCanyonPage() {
           {/* CTA */}
           <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Register at Suite 100, then walk Skye Center the same day
+              Register at our office, then walk Skye Center the same day
             </h2>
             <p className="text-xl text-blue-100 mb-8">
               Walk Skye Canyon model rows and resale streets in one northwest

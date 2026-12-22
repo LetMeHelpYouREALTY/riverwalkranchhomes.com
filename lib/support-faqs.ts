@@ -23,14 +23,14 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
     items: [
       {
         q: "Where does a same-day Summerlin-then-Henderson tour actually start?",
-        a: "At 9406 W Lake Mead Blvd, Suite 100. Summerlin first (10–15 minutes), Henderson second (25–35 minutes via I-215 east). Call or text (702) 500-1955.",
+        a: "At our office. Summerlin first (10–15 minutes), Henderson second (25–35 minutes via I-215 east). Call or text (702) 500-1955.",
       },
       {
         q: "Is the live MLS search on this homepage or on /listings?",
         a: "RealScout widgets appear here and on /listings. Matching stays in RealScout; we sequence the drive from this desk. Agent ID QWdlbnQtMjI1MDUw. Call (702) 500-1955 after you save a list.",
       },
       {
-        q: "What hours is Suite 100 open for a walk-in?",
+        q: "What hours is our office open for a walk-in?",
         a: "Monday–Friday 9am–6pm, Saturday 10am–4pm, Sunday by appointment. Directions and Google Reviews are in the footer on every page.",
       },
       {
@@ -40,11 +40,11 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
     ],
   },
   "/contact": {
-    h2: "Walk-in, Calendly, or call — how Suite 100 actually answers",
+    h2: "Walk-in, Calendly, or call — how our office actually answers",
     items: [
       {
-        q: "Can I walk into Suite 100 without a Calendly hold?",
-        a: "Yes during posted hours: Monday–Friday 9am–6pm, Saturday 10am–4pm, Sunday by appointment. Address is 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134. Call or text (702) 500-1955 if you are already in the parking lot.",
+        q: "Can I walk into our office without a Calendly hold?",
+        a: "Yes during posted hours: Monday–Friday 9am–6pm, Saturday 10am–4pm, Sunday by appointment. Call or text (702) 500-1955 if you are already in the parking lot.",
       },
       {
         q: "What do I bring to a first desk meeting?",
@@ -56,7 +56,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
       },
       {
         q: "Is the first consultation billed?",
-        a: "No. Desk time at Suite 100 is not billed as a consulting hour. Buyer-broker and listing compensation are written later, not at the door. Call (702) 500-1955.",
+        a: "No. Desk time at our office is not billed as a consulting hour. Buyer-broker and listing compensation are written later, not at the door. Call (702) 500-1955.",
       },
     ],
   },
@@ -65,15 +65,15 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
     items: [
       {
         q: "Where do I see Dr. Jan Duffy listing samples before I sign?",
-        a: "At 9406 W Lake Mead Blvd, Suite 100. Brand questions are answered on-site: referral network, photography samples, and who actually answers the phone. Call (702) 500-1955.",
+        a: "At our office. Brand questions are answered on-site: referral network, photography samples, and who actually answers the phone. Call (702) 500-1955.",
       },
       {
         q: "Who handles my transaction?",
-        a: "Dr. Jan Duffy, REALTOR®, licensed since 2008 · 35 years in Las Vegas, handles your transaction personally from Suite 100.",
+        a: "Dr. Jan Duffy, REALTOR®, licensed since 2008 · 35 years in Las Vegas, handles your transaction personally from our office.",
       },
       {
         q: "Is Dr. Jan Duffy commission higher than other Las Vegas brokerages?",
-        a: "No posted rate on this page. Commission is negotiated in writing at the listing or buyer-broker appointment. We walk every cost at Suite 100. Call (702) 500-1955.",
+        a: "No posted rate on this page. Commission is negotiated in writing at the listing or buyer-broker appointment. We walk every cost at our office. Call (702) 500-1955.",
       },
       {
         q: "Can a local REALTOR® in another city brief this office on my outbound or inbound move?",
@@ -82,7 +82,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
     ],
   },
   "/listings": {
-    h2: "Save the MLS list here, then sequence the drive from Lake Mead Blvd",
+    h2: "Save the MLS list here, then sequence the drive from our office",
     items: [
       {
         q: "Is this page the live MLS search or a buyer-process explainer?",
@@ -94,11 +94,11 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
       },
       {
         q: "How do we sequence Summerlin vs Henderson after I save results?",
-        a: "Summerlin first (10–15 minutes from Suite 100), Henderson second (25–35 minutes via I-215 east). We will not tour 12 ZIPs in one day. Named campuses we time by street: Palo Verde High School, Coronado High School. No ratings. Call (702) 500-1955.",
+        a: "Summerlin first (10–15 minutes from our office), Henderson second (25–35 minutes via I-215 east). We will not tour 12 ZIPs in one day. Named campuses we time by street: Palo Verde High School, Coronado High School. No ratings. Call (702) 500-1955.",
       },
       {
         q: "Where are HOA dues checked before I write an offer from this search?",
-        a: "At Suite 100 or on the listing packet before the offer. This page last published HOA ranges from about $25/month for basic maintenance to $400+/month for guard-gated product, with many streets in a $50–$150 band. Confirm the packet for the APN — not this range.",
+        a: "At our office or on the listing packet before the offer. This page last published HOA ranges from about $25/month for basic maintenance to $400+/month for guard-gated product, with many streets in a $50–$150 band. Confirm the packet for the APN — not this range.",
       },
     ],
   },
@@ -107,7 +107,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
     items: [
       {
         q: "Which phone number do I call?",
-        a: " Call (702) 500-1955. Address is 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134. Hours: Monday–Friday 9am–6pm, Saturday 10am–4pm, Sunday by appointment.",
+        a: " Call (702) 500-1955. Hours: Monday–Friday 9am–6pm, Saturday 10am–4pm, Sunday by appointment.",
       },
       {
         q: "How do I leave a Google review that actually helps the Maps listing?",
@@ -119,7 +119,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
       },
       {
         q: "Can I get directions and a same-day desk visit from this page?",
-        a: "Yes. Directions, Call, and Reviews buttons are on this URL and in the footer. Walk-ins during posted hours start at Suite 100. Call or text (702) 500-1955 if you are already in the parking lot.",
+        a: "Yes. Directions, Call, and Reviews buttons are on this URL and in the footer. Walk-ins during posted hours start at our office. Call or text (702) 500-1955 if you are already in the parking lot.",
       },
     ],
   },
@@ -128,7 +128,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
     items: [
       {
         q: "Is the dark stats band a live quote for my address?",
-        a: "No. Bring the APN to 9406 W Lake Mead Blvd, Suite 100. The report is a January 2026 snapshot. The decision needs your address. Call (702) 500-1955.",
+        a: "No. Bring the APN to our office. The report is a January 2026 snapshot. The decision needs your address. Call (702) 500-1955.",
       },
       {
         q: "What median and YoY figures did this report last publish?",
@@ -149,7 +149,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
     items: [
       {
         q: "Where are these 2026 forces applied to a specific ZIP?",
-        a: "At Suite 100. California inbound demand, data-center hiring, no state income tax, new-construction inventory, and mortgage-rate ranges are briefing notes — not a forecast letter. Call (702) 500-1955.",
+        a: "At our office. California inbound demand, data-center hiring, no state income tax, new-construction inventory, and mortgage-rate ranges are briefing notes — not a forecast letter. Call (702) 500-1955.",
       },
       {
         q: "What median and DOM did the insights page last publish for January 2026?",
@@ -170,7 +170,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
     items: [
       {
         q: "What week does this update cover, and where do I get same-week comps?",
-        a: "This update covers the week of January 20, 2026. Call (702) 500-1955 for same-week comps in your ZIP. Desk: 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134.",
+        a: "This update covers the week of January 20, 2026. Call (702) 500-1955 for same-week comps in your ZIP.",
       },
       {
         q: "What valley print did that week last publish?",

@@ -42,8 +42,7 @@ export default function GreenValleyPage() {
             <HeadingPhoto path="/neighborhoods/green-valley" />
 
             <p className="text-xl text-slate-600">
-              1988 tree canopy, The District midpoint, 25–35 minutes from Suite
-              100. $520K median, 26 DOM with{" "}
+              1988 tree canopy, The District midpoint, 25–35 minutes from our office. $520K median, 26 DOM with{" "}
               Dr. Jan Duffy.
             </p>
             <div className="mt-8">
@@ -105,7 +104,7 @@ export default function GreenValleyPage() {
                 and golf. Three decades later the comparison is canopy age and
                 lot size vs newer Henderson rec campuses. Today,{" "}
                 Dr. Jan Duffy sequences Green
-                Valley tours from Suite 100: The District first, then
+                Valley tours from our office: The District first, then
                 golf-course HOAs and interior streets on a 25–35 minute I-215
                 east clock.
               </p>
@@ -151,7 +150,7 @@ export default function GreenValleyPage() {
                 between Green Valley proper, Green Valley Ranch, and Green
                 Valley South. Each area is compared by tree canopy age,
                 golf-course adjacency, The District retail, and commute minutes
-                from Suite 100. Call (702) 500-1955.
+                from our office. Call (702) 500-1955.
               </p>
             </div>
           </section>
@@ -166,8 +165,7 @@ export default function GreenValleyPage() {
             </h2>
             <p className="text-xl text-blue-100 mb-8">
               Meet at The District, then tour Green Valley's mature-tree
-              streets. Henderson is 25–35 minutes east of the Lake Mead Blvd
-              office via I-215.
+              streets. Henderson is 25–35 minutes east of our office via I-215.
             </p>
             <CtaActions variant="onDark" />
           </section>

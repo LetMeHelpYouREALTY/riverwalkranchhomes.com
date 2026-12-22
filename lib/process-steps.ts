@@ -19,8 +19,8 @@ export type ProcessCopy = {
 export const processSteps: Record<string, ProcessCopy[]> = {
   "/buyers": [
     {
-      h2: "Five buyer clocks from Suite 100, not a copied MLS-search loop",
-      body: "This page is representation: lender letter, two-ZIP tours, inspections, and occupancy. Live inventory search lives on /listings. Call (702) 500-1955. 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134.",
+      h2: "Five buyer clocks from our office, not a copied MLS-search loop",
+      body: "This page is representation: lender letter, two-ZIP tours, inspections, and occupancy. Live inventory search lives on /listings. Call (702) 500-1955. Berkshire Hathaway HomeServices Nevada Properties · License S.0197614.LLC.",
       steps: [
         {
           title: "Lender letter before the first showing",
@@ -28,7 +28,7 @@ export const processSteps: Record<string, ProcessCopy[]> = {
         },
         {
           title: "Beds, baths, and square footage on the saved search",
-          body: "RealScout holds the live MLS. We set filters at Suite 100 so alerts match the budget on the letter, not a wish list.",
+          body: "RealScout holds the live MLS. We set filters at our office so alerts match the budget on the letter, not a wish list.",
         },
         {
           title: "Two-ZIP tour, not twelve",
@@ -36,7 +36,7 @@ export const processSteps: Record<string, ProcessCopy[]> = {
         },
         {
           title: "Inspection, appraisal, and HOA docs in writing",
-          body: "Repair credits and occupancy dates are written at 9406 W Lake Mead Blvd. Named campuses (Palo Verde, Coronado, Arbor View) are commute minutes by address at ccsd.net/zoning.",
+          body: "Repair credits and occupancy dates are written at our office. Named campuses (Palo Verde, Coronado, Arbor View) are commute minutes by address at ccsd.net/zoning.",
         },
         {
           title: "Keys after the occupancy date is on the calendar",
@@ -60,7 +60,7 @@ export const processSteps: Record<string, ProcessCopy[]> = {
         },
         {
           title: "Save a shortlist of addresses, not a camera roll",
-          body: "RealScout saves the search. We sequence Summerlin, Henderson, or 55+ from 9406 W Lake Mead Blvd, Suite 100.",
+          body: "RealScout saves the search. We sequence Summerlin, Henderson, or 55+ from our office.",
         },
         {
           title: "Book the showing clock, not a random open-house hopscotch",
@@ -76,7 +76,7 @@ export const processSteps: Record<string, ProcessCopy[]> = {
   "/services": [
     {
       h2: "Intake, MLS filters, and closing paperwork — four clocks, one west-valley desk",
-      body: "Buyer, listing, 55+, and relocation files start at 9406 W Lake Mead Blvd, Suite 100 so showing routes and Dr. Jan Duffy paperwork share one start. Call (702) 500-1955.",
+      body: "Buyer, listing, 55+, and relocation files start at our office so showing routes and Dr. Jan Duffy paperwork share one start. Call (702) 500-1955.",
       steps: [
         {
           title: "Intake on address, timeline, and occupancy",
@@ -102,7 +102,7 @@ export const processSteps: Record<string, ProcessCopy[]> = {
       steps: [
         {
           title: "Brokerage line on every listing and buyer agreement",
-          body: "Dr. Jan Duffy, REALTOR®. 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134. Call (702) 500-1955.",
+          body: "Dr. Jan Duffy, REALTOR®. Berkshire Hathaway HomeServices Nevada Properties · License S.0197614.LLC. Call (702) 500-1955.",
         },
         {
           title: "Written disclosure standards on every file",
@@ -110,7 +110,7 @@ export const processSteps: Record<string, ProcessCopy[]> = {
         },
         {
           title: "Referral desks for inbound California and outbound states",
-          body: "Destination agents are briefed from this office. Local showings still start at Suite 100 — 10–15 minutes to most Summerlin villages.",
+          body: "Destination agents are briefed from this office. Local showings still start at our office — 10–15 minutes to most Summerlin villages.",
         },
       ],
     },
@@ -122,7 +122,7 @@ export const processSteps: Record<string, ProcessCopy[]> = {
       steps: [
         {
           title: "Dr. Jan Duffy on the listing agreement",
-          body: "Dr. Jan Duffy handles your file personally. Samples are reviewed at 9406 W Lake Mead Blvd, Suite 100.",
+          body: "Dr. Jan Duffy handles your file personally. Samples are reviewed at our office.",
         },
         {
           title: "Listing syndication beyond the local MLS",
@@ -137,8 +137,8 @@ export const processSteps: Record<string, ProcessCopy[]> = {
           body: "Ask who writes remarks and who negotiates. The work is the agent; the brokerage is on the page.",
         },
         {
-          title: "Local showings start at Suite 100",
-          body: "Every local showing starts at Suite 100 with Dr. Jan Duffy.",
+          title: "Local showings start at our office",
+          body: "Every local showing starts at our office with Dr. Jan Duffy.",
         },
         {
           title: "Closed-file street comps you can ask for at the desk",
@@ -149,12 +149,12 @@ export const processSteps: Record<string, ProcessCopy[]> = {
   ],
   "/contact": [
     {
-      h2: "What happens after you call the Lake Mead Blvd desk",
-      body: "Walk-ins during posted hours are welcome at Suite 100. Calendly showings can start here and continue to the property. Call or text (702) 500-1955. Email homes@heyberkshire.com for documents — not listing keys.",
+      h2: "What happens after you call our office",
+      body: "Walk-ins during posted hours are welcome at our office. Calendly showings can start here and continue to the property. Call or text (702) 500-1955. Email homes@heyberkshire.com for documents — not listing keys.",
       steps: [
         {
           title: "A named agent, not a round-robin call center",
-          body: "Dr. Jan Duffy, REALTOR®. The Maps pin is 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134.",
+          body: "Dr. Jan Duffy, REALTOR®.",
         },
         {
           title: "Same-day reply on the number you left",
@@ -169,8 +169,8 @@ export const processSteps: Record<string, ProcessCopy[]> = {
   ],
   "/luxury-homes": [
     {
-      h2: "How a $1M+ listing is marketed from Suite 100",
-      body: "Photography, gate access, and off-market windows are scoped at 9406 W Lake Mead Blvd before any public caption. Drive times: Ridges 15–20 minutes, Southern Highlands 25–35, Lake Las Vegas 35–45. Call (702) 500-1955.",
+      h2: "How a $1M+ listing is marketed from our office",
+      body: "Photography, gate access, and off-market windows are scoped at our office before any public caption. Drive times: Ridges 15–20 minutes, Southern Highlands 25–35, Lake Las Vegas 35–45. Call (702) 500-1955.",
       steps: [
         {
           title: "Named brokerage on the listing agreement",

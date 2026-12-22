@@ -22,23 +22,23 @@ export type FaqHubCategory = {
 export const faqHubCategories: FaqHubCategory[] = [
   {
     id: "bhhs",
-    h2: "Dr. Jan Duffy at Suite 100 — not a national slogan",
+    h2: "Dr. Jan Duffy at our office — not a national slogan",
     items: [
       {
         q: "Where do I see local Dr. Jan Duffy samples before I pick an agent?",
-        a: "At 9406 W Lake Mead Blvd, Suite 100. Photography, remarks, and who answers the phone are shown here. Call (702) 500-1955.",
+        a: "At our office. Photography, remarks, and who answers the phone are shown here. Call (702) 500-1955.",
       },
       {
         q: "Who handles my transaction?",
-        a: "Dr. Jan Duffy, REALTOR®, licensed since 2008 · 35 years in Las Vegas, handles your transaction personally from Suite 100.",
+        a: "Dr. Jan Duffy, REALTOR®, licensed since 2008 · 35 years in Las Vegas, handles your transaction personally from our office.",
       },
       {
-        q: "Which cities does this office actually tour from Lake Mead Blvd?",
-        a: "Las Vegas, Henderson, North Las Vegas, and Clark County streets we can time from Suite 100. Specialized pages exist for Summerlin, The Ridges, Skye Canyon, Southern Highlands, Green Valley, and Inspirada. Call (702) 500-1955.",
+        q: "Which cities does this office actually tour from our office?",
+        a: "Las Vegas, Henderson, North Las Vegas, and Clark County streets we can time from our office. Specialized pages exist for Summerlin, The Ridges, Skye Canyon, Southern Highlands, Green Valley, and Inspirada. Call (702) 500-1955.",
       },
       {
         q: "Is Dr. Jan Duffy commission posted as a higher rate on this site?",
-        a: "No. Commission is negotiated in writing at the appointment. We walk every cost at Suite 100. Call (702) 500-1955.",
+        a: "No. Commission is negotiated in writing at the appointment. We walk every cost at our office. Call (702) 500-1955.",
       },
     ],
   },
@@ -51,7 +51,7 @@ export const faqHubCategories: FaqHubCategory[] = [
         a: "Typically 30–45 days. Cash can close in about 7–14 days when title is clean. Timeline still depends on financing, inspections, and contingencies. Call (702) 500-1955.",
       },
       {
-        q: "Do I need a pre-approval before the first Suite 100 meeting?",
+        q: "Do I need a pre-approval before the first office meeting?",
         a: "A letter helps on competitive streets, but the first desk meeting can start without it. We introduce local lenders from this office. Call (702) 500-1955.",
       },
       {
@@ -60,7 +60,7 @@ export const faqHubCategories: FaqHubCategory[] = [
       },
       {
         q: "Do I register Dr. Jan before walking a builder model?",
-        a: "Yes. Most Las Vegas and Henderson builders require your agent on the first visit. Start at Suite 100, then the model row. Call (702) 500-1955.",
+        a: "Yes. Most Las Vegas and Henderson builders require your agent on the first visit. Start at our office, then the model row. Call (702) 500-1955.",
       },
     ],
   },
@@ -70,7 +70,7 @@ export const faqHubCategories: FaqHubCategory[] = [
     items: [
       {
         q: "Where is a listing CMA pulled before photography is booked?",
-        a: "At Suite 100, then we walk the house. Overpriced homes sit. We price to recent closes. Call (702) 500-1955.",
+        a: "At our office, then we walk the house. Overpriced homes sit. We price to recent closes. Call (702) 500-1955.",
       },
       {
         q: "What January 2026 days-on-market figures did this hub last publish?",
@@ -82,7 +82,7 @@ export const faqHubCategories: FaqHubCategory[] = [
       },
       {
         q: "How does Dr. Jan Duffy market a listing once photos are done?",
-        a: "Professional photography, virtual tours, MLS syndication, referral network exposure, and paid digital. Scope is set at Suite 100 before the photographer is booked.",
+        a: "Professional photography, virtual tours, MLS syndication, referral network exposure, and paid digital. Scope is set at our office before the photographer is booked.",
       },
     ],
   },
@@ -92,7 +92,7 @@ export const faqHubCategories: FaqHubCategory[] = [
     items: [
       {
         q: "Where are rent comps and HOA rental caps reviewed?",
-        a: "At Suite 100 before you fly in. HOA rental caps kill deals. Then we tour North Las Vegas, Henderson, or southwest ZIP clusters. Call (702) 500-1955.",
+        a: "At our office before you fly in. HOA rental caps kill deals. Then we tour North Las Vegas, Henderson, or southwest ZIP clusters. Call (702) 500-1955.",
       },
       {
         q: "What cash-on-cash range did this hub last publish?",
@@ -110,7 +110,7 @@ export const faqHubCategories: FaqHubCategory[] = [
     items: [
       {
         q: "Can Dr. Jan Duffy coordinate the origin-city sale with this office?",
-        a: "Yes. Origin and destination agents are briefed from Suite 100 so both contracts share a calendar. Call (702) 500-1955.",
+        a: "Yes. Origin and destination agents are briefed from our office so both contracts share a calendar. Call (702) 500-1955.",
       },
       {
         q: "Which named campuses do we time on Day 1 vs Day 2?",
@@ -132,7 +132,7 @@ export const faqHubCategories: FaqHubCategory[] = [
       },
       {
         q: "Which number do I call?",
-        a: "Call (702) 500-1955. Email homes@heyberkshire.com. Address: 9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134.",
+        a: "Call (702) 500-1955. Email homes@heyberkshire.com. Berkshire Hathaway HomeServices Nevada Properties · License S.0197614.LLC.",
       },
       {
         q: "What closed-volume snapshot did this hub last publish?",

@@ -49,7 +49,7 @@ const luxuryNeighborhoods = [
     location: "Summerlin",
     priceRange: "$2M - $15M+",
     description:
-      "Guard-gated Summerlin ridge lots, Bear's Best Golf Club, and custom estates. January 2026 median $2.5M. Gate lists from Suite 100.",
+      "Guard-gated Summerlin ridge lots, Bear's Best Golf Club, and custom estates. January 2026 median $2.5M. Gate lists from our office.",
     features: [
       "Guard-gated",
       "Custom estates",
@@ -62,7 +62,7 @@ const luxuryNeighborhoods = [
     location: "Henderson",
     priceRange: "$1.5M - $10M+",
     description:
-      "Hillside Henderson lots, Dragon Ridge Country Club, and Strip-view streets. $1.5M–$10M+ published band. 25–35 minutes from Suite 100.",
+      "Hillside Henderson lots, Dragon Ridge Country Club, and Strip-view streets. $1.5M–$10M+ published band. 25–35 minutes from our office.",
     features: [
       "Hillside location",
       "Strip views",
@@ -88,7 +88,7 @@ const luxuryNeighborhoods = [
     location: "Summerlin",
     priceRange: "$3M - $20M+",
     description:
-      "Tom Fazio golf, 250 homesites, membership by invitation. $3M–$20M+ published band. Gate lists confirmed at Suite 100.",
+      "Tom Fazio golf, 250 homesites, membership by invitation. $3M–$20M+ published band. Gate lists confirmed at our office.",
     features: [
       "Private golf",
       "250 homesites",
@@ -150,7 +150,7 @@ export default function LuxuryHomesPage() {
             <div className="flex flex-wrap justify-center gap-4 text-sm text-slate-500">
               <span className="flex items-center">
                 <CheckCircle className="h-4 w-4 text-green-500 mr-1" /> Gate
-                lists confirmed at Suite 100
+                lists confirmed at our office
               </span>
               <span className="flex items-center">
                 <CheckCircle className="h-4 w-4 text-green-500 mr-1" />{" "}
@@ -215,7 +215,7 @@ export default function LuxuryHomesPage() {
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               Guard-gated, golf-course, and lakefront luxury product is compared
-              by square footage, HOA packet, and drive time from Suite 100—not
+              by square footage, HOA packet, and drive time from our office—not
               by slogan. From The Ridges to Southern Highlands to Lake Las
               Vegas, we sequence one campus per afternoon.
             </p>

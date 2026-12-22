@@ -673,7 +673,7 @@ export const DOMAIN_CONFIGS: Record<string, DomainConfig> = {
     tagline: "Las Vegas Real Estate — Dr. Jan Duffy",
     description:
       "Search Las Vegas homes for sale. Expert real estate guidance from Dr. Jan Duffy, Nevada, REALTOR®.",
-    heroHeadline: "Buy or sell from 9406 W Lake Mead Blvd, Suite 100",
+    heroHeadline: "Buy or sell from our office",
     heroSubheadline:
       "Dr. Jan Duffy sequences Summerlin 10–15 minutes, then Henderson 25–35. Call (702) 500-1955.",
     keywords: [
@@ -684,7 +684,7 @@ export const DOMAIN_CONFIGS: Record<string, DomainConfig> = {
     pageType: "search",
     realscoutAgentId: REALSCOUT_AGENT_ID,
     ctaBadge: "",
-    ctaHeadline: "Book Suite 100, then the first two ZIP loops",
+    ctaHeadline: "Book a call, then the first two ZIP loops",
     ctaSubheadline: "Call or text (702) 500-1955. The Maps pin is this desk.",
   },
   "opportunityzonespecialists.com": {
@@ -737,7 +737,7 @@ export const DOMAIN_CONFIGS: Record<string, DomainConfig> = {
       "Dr. Jan Duffy, Las Vegas REALTOR® — buy, sell, and invest across the Las Vegas Valley.",
     heroHeadline: "Dr. Jan Duffy | Las Vegas Real Estate",
     heroSubheadline:
-      "Licensed since 2008 · 35 years in Las Vegas, serving Las Vegas buyers and sellers from Suite 100 on Lake Mead Blvd.",
+      "Licensed since 2008 · 35 years in Las Vegas, serving Las Vegas buyers and sellers from our office.",
     keywords: ["Dr Jan Duffy", "Las Vegas realtor", "Dr Jan Duffy real estate"],
     pageType: "search",
     realscoutAgentId: REALSCOUT_AGENT_ID,
@@ -775,7 +775,7 @@ export const DEFAULT_CONFIG: DomainConfig = {
   tagline: "Las Vegas Homes for Sale",
   description:
     "Search Las Vegas homes for sale. Expert real estate guidance from Dr. Jan Duffy, REALTOR®.",
-  heroHeadline: "Buy or sell from 9406 W Lake Mead Blvd, Suite 100",
+  heroHeadline: "Buy or sell from our office",
   heroSubheadline:
     "Dr. Jan Duffy sequences Summerlin 10–15 minutes, then Henderson 25–35. Call (702) 500-1955.",
   keywords: [
@@ -786,7 +786,7 @@ export const DEFAULT_CONFIG: DomainConfig = {
   pageType: "search",
   realscoutAgentId: REALSCOUT_AGENT_ID,
   ctaBadge: "",
-  ctaHeadline: "Book Suite 100, then the first two ZIP loops",
+  ctaHeadline: "Book a call, then the first two ZIP loops",
   ctaSubheadline: "Call or text (702) 500-1955. The Maps pin is this desk.",
 };
 

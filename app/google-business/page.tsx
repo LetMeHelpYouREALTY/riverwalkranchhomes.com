@@ -84,10 +84,8 @@ export default function GoogleBusinessPage() {
                         aria-hidden="true"
                       />
                       <div>
-                        <p className="font-medium">{nap.street}</p>
-                        <p>
-                          {nap.city}, {nap.state} {nap.zip}
-                        </p>
+                        <p className="font-medium">{nap.brokerage}</p>
+                        <p>License {nap.license}</p>
                       </div>
                     </div>
                     <div className="flex items-start gap-3">
@@ -164,7 +162,7 @@ export default function GoogleBusinessPage() {
             data-leftover-band="/google-business#2"
           >
             <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
-              Mon–Fri 9am–6pm, Sat 10am–4pm at Suite 100 — Sunday by appointment
+              Mon–Fri 9am–6pm, Sat 10am–4pm at our office — Sunday by appointment
             </h2>
             <HeadingPhoto
               path="/google-business"
@@ -175,7 +173,6 @@ export default function GoogleBusinessPage() {
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-6">
               Hours on this URL must match Google Business. Walk-ins welcome
               during posted hours. Call (702) 500-1955.
-              9406 W Lake Mead Blvd, Suite 100, Las Vegas, NV 89134.
             </p>
             <div className="bg-slate-50 rounded-xl p-6">
               <div className="flex items-center gap-2 mb-4">
@@ -199,8 +196,7 @@ export default function GoogleBusinessPage() {
             data-leftover-band="/google-business#3"
           >
             <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
-              Maps pin at 9406 W Lake Mead Blvd — Directions and Google Reviews
-              on this URL
+              Book a call and Google Reviews on this URL
             </h2>
             <HeadingPhoto
               path="/google-business"
@@ -209,26 +205,16 @@ export default function GoogleBusinessPage() {
               priority
             />
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-6">
-              The embed, Get Directions, and View Google Reviews buttons are the
-              GBP actions. Call or text (702) 500-1955.
+              Book a 15-minute call or read Google Reviews. Call or text (702) 500-1955.
             </p>
-            <div className="rounded-xl overflow-hidden border border-slate-200 mb-6">
-              <iframe
-                title="Map to Dr. Jan Duffy's office, 9406 W Lake Mead Blvd"
-                src={maps.embedSrc}
-                className="w-full h-72"
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-              />
-            </div>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
-                href={maps.directionsUrl}
+                href={maps.bookCallUrl}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener"
                 className="inline-flex items-center justify-center min-h-[44px] px-6 py-3 rounded-md bg-blue-600 text-white font-semibold hover:bg-blue-700"
               >
-                Get Directions
+                Book a call
               </a>
               <a
                 href={googleReviewsUrl}
@@ -246,7 +232,7 @@ export default function GoogleBusinessPage() {
               </a>
             </div>
             <p className="text-center text-sm text-slate-500 mt-4">
-              {nap.fullAddress}
+              {nap.officeLine}
             </p>
           </section>
 
@@ -263,8 +249,7 @@ export default function GoogleBusinessPage() {
                 aria-hidden="true"
               />
               <h2 className="text-2xl font-bold text-slate-900 mb-4">
-                Write the GBP review on this URL — Maps ranking uses the Suite
-                100 pin
+                Write a Google review for Dr. Jan Duffy
               </h2>
               <p className="text-slate-600 mb-6 max-w-2xl mx-auto">
                 If Dr. Jan helped you buy or sell a home, please consider
@@ -285,7 +270,7 @@ export default function GoogleBusinessPage() {
           <section className="max-w-4xl mx-auto">
             <div className="bg-slate-900 text-white rounded-2xl p-8 md:p-12 text-center">
               <h2 className="text-3xl font-bold mb-4">
-                The Maps pin is 9406 W Lake Mead Blvd, Suite 100 — start there
+                Call Dr. Jan Duffy to get started
               </h2>
               <p className="text-xl text-slate-300 mb-8">
                 Contact Dr. Jan Duffy for a free consultation about buying or

@@ -43,8 +43,7 @@ export default function MountainsEdgePage() {
             <HeadingPhoto path="/neighborhoods/mountains-edge" />
 
             <p className="text-xl text-slate-600">
-              Exploration Peak then I-15/Blue Diamond, 20–30 minutes from Suite
-              100. $475K median, 27 DOM, 234 listings with{" "}
+              Exploration Peak then I-15/Blue Diamond, 20–30 minutes from our office. $475K median, 27 DOM, 234 listings with{" "}
               Dr. Jan Duffy.
             </p>
             <div className="mt-8">
@@ -127,7 +126,7 @@ export default function MountainsEdgePage() {
                 Duffy understands that value doesn't mean compromise—it means
                 finding the right home at the right price. For buyers priced out
                 of Summerlin or Henderson, Mountains Edge is compared by square
-                footage, HOA dues, and minutes from Suite 100 — not as a swapped
+                footage, HOA dues, and minutes from our office — not as a swapped
                 Summerlin caption.
               </p>
 

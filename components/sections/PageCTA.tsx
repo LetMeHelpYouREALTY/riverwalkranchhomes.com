@@ -24,16 +24,16 @@ export default function PageCTA({
         <p className="mt-6 text-blue-200 text-sm">
           {nap.shortName}, REALTOR®
         </p>
-        <p className="mt-2 text-blue-200 text-sm">{nap.fullAddress}</p>
+        <p className="mt-2 text-blue-200 text-sm">{nap.officeLine}</p>
         <div className="mt-4 flex flex-wrap justify-center gap-4 text-sm">
           <a
-            href={maps.directionsUrl}
+            href={maps.bookCallUrl}
             target="_blank"
-            rel="noopener noreferrer"
+            rel="noopener"
             className="inline-flex items-center text-blue-100 hover:text-white underline-offset-2 hover:underline"
           >
             <Navigation className="h-4 w-4 mr-1" aria-hidden="true" />
-            Directions
+            Book a call
           </a>
           <a
             href={googleReviewsUrl}

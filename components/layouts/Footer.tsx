@@ -38,11 +38,11 @@ export default function Footer() {
               Licensed since 2008 · 35 years in Las Vegas. Buying, selling, and
               relocating in Las Vegas, Henderson, and Summerlin.
             </p>
-            <address className="not-italic text-slate-300 text-sm mb-4">
-              {nap.street}
+            <p className="text-slate-300 text-sm mb-4">
+              {nap.brokerage}
               <br />
-              {nap.city}, {nap.state} {nap.zip}
-            </address>
+              License {nap.license}
+            </p>
             <div className="flex space-x-3">
               <a
                 href={socialProfiles.facebook}
@@ -150,16 +150,11 @@ export default function Footer() {
                   className="h-5 w-5 mr-3 text-blue-400 flex-shrink-0 mt-0.5"
                   aria-hidden="true"
                 />
-                <a
-                  href={maps.placeUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-slate-300 hover:text-white transition-colors text-sm"
-                >
-                  {nap.street}
+                <span className="text-slate-300 text-sm">
+                  {nap.brokerage}
                   <br />
-                  {nap.city}, {nap.state} {nap.zip}
-                </a>
+                  License {nap.license}
+                </span>
               </li>
               <li className="flex items-center">
                 <Phone
@@ -214,13 +209,13 @@ export default function Footer() {
                 Call {ctaPhone.display}
               </a>
               <a
-                href={maps.directionsUrl}
+                href={maps.bookCallUrl}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener"
                 className="inline-flex items-center justify-center border border-slate-600 hover:border-white text-slate-200 px-4 py-2 rounded-md text-sm font-semibold"
               >
                 <Navigation className="h-4 w-4 mr-2" aria-hidden="true" />
-                Directions
+                Book a call
               </a>
               <a
                 href={googleReviewsUrl}
@@ -233,16 +228,6 @@ export default function Footer() {
               </a>
             </div>
           </div>
-        </div>
-
-        <div className="mt-10 rounded-lg overflow-hidden border border-slate-800">
-          <iframe
-            title={`Map to ${nap.shortName} at ${nap.fullAddress}`}
-            src={maps.embedSrc}
-            className="w-full h-56"
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-          />
         </div>
 
         <div className="border-t border-slate-800 mt-8 pt-8">
@@ -281,7 +266,7 @@ export default function Footer() {
             Berkshire Hathaway HomeServices Nevada Properties since September 2008 · License S.0197614.LLC
           </p>
           <p className="text-slate-500 text-xs mt-2 text-center">
-            {nap.fullAddress} · Office {officePhone.display} · Call or text{" "}
+            Office {officePhone.display} · Call or text{" "}
             {ctaPhone.display}
           </p>
           <MlsDisclaimer className="mt-4 text-center max-w-4xl mx-auto text-slate-600" />

@@ -59,7 +59,7 @@ export default function NeighborhoodCommute({
         <p className="text-slate-600 text-sm">
           These are typical ranges already published for this village, not a
           live ETA. Call or text {ctaPhone.display} and we will re-time the
-          listing street from {nap.fullAddress} before we leave.
+          drive to the listing street before we leave.
         </p>
       </div>
     </div>

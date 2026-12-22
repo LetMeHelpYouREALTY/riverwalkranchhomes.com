@@ -101,7 +101,7 @@ export default async function Home() {
           </h2>
           <HeadingPhoto path="/" level="h2" photo={photos.summerlin} priority />
           <p className="text-lg text-slate-600 mb-8 text-center">
-            Same west-valley start at 9406 W Lake Mead Blvd, Suite 100. We pick
+            Same west-valley start at our office. We pick
             two contrasting pins so you are not averaging the whole valley.
           </p>
           <div className="grid md:grid-cols-3 gap-6">
@@ -130,7 +130,7 @@ export default async function Home() {
             </div>
           </div>
           <p className="text-sm text-slate-600 mt-8 mb-6 text-center">
-            {nap.shortName}, REALTOR® · {nap.fullAddress} · Call or text{" "}
+            {nap.shortName}, REALTOR® · {nap.officeLine} · Call or text{" "}
             {ctaPhone.display}.
           </p>
           <CtaActions variant="onLight" />
@@ -207,7 +207,7 @@ export default async function Home() {
       <SupportFaqs path="/" />
       <LeftoverBand path="/" slot={1} />
       <p className="sr-only">
-        {nap.name}. {nap.fullAddress}. Call {ctaPhone.display}.
+        {nap.name}. {nap.officeLine}. Call {ctaPhone.display}.
       </p>
     </main>
   );

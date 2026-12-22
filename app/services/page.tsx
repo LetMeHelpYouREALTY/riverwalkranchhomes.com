@@ -65,7 +65,7 @@ const sellerTypes = [
     title: "Move-Up Sellers",
     href: "/sellers/move-up",
     description:
-      "Coordinate the sale and the next purchase from Suite 100 so dates do not collide.",
+      "Coordinate the sale and the next purchase from our office so dates do not collide.",
   },
   {
     title: "Downsizing Sellers",
@@ -145,7 +145,7 @@ export default function ServicesPage() {
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               /buyers/california-relocator, /buyers/first-time-buyers, and
-              /buyers/luxury-homes-las-vegas are separate clocks from Suite 100.
+              /buyers/luxury-homes-las-vegas are separate clocks from our office.
               We do not stack a Henderson luxury afternoon with a first-purchase
               FHA briefing. Call (702) 500-1955.
             </p>
@@ -178,8 +178,7 @@ export default function ServicesPage() {
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               /sellers/move-up, /sellers/downsizing, /sellers/divorce-probate,
-              and /sellers/relocation start with dates at 9406 W Lake Mead Blvd,
-              Suite 100. The MLS remarks wait until the occupancy and
+              and /sellers/relocation start with dates at our office. The MLS remarks wait until the occupancy and
               next-address clock is written. Call (702) 500-1955.
             </p>
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4">

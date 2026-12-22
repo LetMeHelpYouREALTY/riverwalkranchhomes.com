@@ -14,7 +14,7 @@ export default function LocalTrustBar() {
         <p className="min-w-0 truncate">
           <span className="font-semibold">{nap.shortName}</span>
           <span className="text-slate-400"> · REALTOR® · </span>
-          <span>{nap.fullAddress}</span>
+          <span>{nap.officeLine}</span>
         </p>
         <div className="flex flex-wrap items-center gap-x-4 gap-y-1 shrink-0">
           <span className="inline-flex items-center text-slate-300">
@@ -29,13 +29,13 @@ export default function LocalTrustBar() {
             Call {ctaPhone.display}
           </a>
           <a
-            href={maps.directionsUrl}
+            href={maps.bookCallUrl}
             target="_blank"
-            rel="noopener noreferrer"
+            rel="noopener"
             className="inline-flex items-center hover:text-blue-200"
           >
             <Navigation className="h-3.5 w-3.5 mr-1" aria-hidden="true" />
-            Directions
+            Book a call
           </a>
           <a
             href={googleReviewsUrl}

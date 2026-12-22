@@ -50,7 +50,7 @@ export default function CtaActions({
         </Link>
       </div>
       <p className={`mt-6 text-center text-sm ${napClass}`}>
-        {nap.shortName}, REALTOR® · {nap.fullAddress} · Call {ctaPhone.display}
+        {nap.shortName}, REALTOR® · {nap.officeLine} · Call {ctaPhone.display}
       </p>
     </div>
   );
