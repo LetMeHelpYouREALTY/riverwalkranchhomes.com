@@ -31,7 +31,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
       },
       {
         q: "What hours is our office open for a walk-in?",
-        a: "Monday–Friday 9am–6pm, Saturday 10am–4pm, Sunday by appointment. Directions and Google Reviews are in the footer on every page.",
+        a: "Monday–Friday 9am–6pm, Saturday 10am–4pm, Sunday by appointment. Book a call and Google Reviews are in the footer on every page.",
       },
       {
         q: "Are buyer-broker fees posted as a number on the homepage?",
@@ -118,8 +118,8 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
         a: "They should. This URL exists so Maps, GBP, and the website say the same name, address, hours, and office line. If a post or photo is off, tell the desk. Call (702) 500-1955.",
       },
       {
-        q: "Can I get directions and a same-day desk visit from this page?",
-        a: "Yes. Directions, Call, and Reviews buttons are on this URL and in the footer. Walk-ins during posted hours start at our office. Call or text (702) 500-1955 if you are already in the parking lot.",
+        q: "Can I book a call or a same-day visit from this page?",
+        a: "Yes. Book a call, Call, and Reviews buttons are on this URL and in the footer. Walk-ins during posted hours start at our office. Call or text (702) 500-1955 if you are already in the parking lot.",
       },
     ],
   },

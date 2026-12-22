@@ -227,7 +227,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     ],
     h3: "Office hours and how to start",
     h3Body:
-      "Mon–Fri 9am–6pm, Sat 10am–4pm, Sunday by appointment. Book a consult, then we drive. Directions and Google Reviews links are in the footer on every page.",
+      "Mon–Fri 9am–6pm, Sat 10am–4pm, Sunday by appointment. Book a consult, then we drive. Book a call and Google Reviews links are in the footer on every page.",
   },
   "/about": {
     h2: "Meet Dr. Jan Duffy at our office, not a call center",
@@ -247,7 +247,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     facts: [
       "Berkshire Hathaway HomeServices Nevada Properties · License S.0197614.LLC",
       "Call or text (702) 500-1955",
-      "Map embed, Directions, and View Google Reviews are on this page and the footer",
+      "Book a call and View Google Reviews are on this page and the footer",
     ],
     h3: "What to bring to the contact desk",
     h3Body:
@@ -261,7 +261,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
       "Mon–Fri 9am–6pm, Sat 10am–4pm, Sunday by appointment",
       "Reviews, posts, and photos should match what you see on Google",
     ],
-    h3: "Call, Directions, and Reviews from this URL",
+    h3: "Call, Book a call, and Reviews from this URL",
     h3Body:
       "Use the buttons on this page to call, book a call, or open Google Reviews. Inconsistent NAP is a Maps ranking leak—this page is the on-site source of truth.",
   },

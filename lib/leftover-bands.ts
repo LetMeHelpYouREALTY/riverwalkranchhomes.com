@@ -27,7 +27,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
           note: "Star rating cited on this page. Write the review on the Google listing that matches this NAP.",
         },
         {
-          name: "Directions",
+          name: "Hours",
           note: "Mon–Fri 9am–6pm, Sat 10am–4pm, Sunday by appointment.",
         },
         {
@@ -1580,7 +1580,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/contact": [
     {
       h2: "Walk-in hours and (702) 500-1955 at our office — the Maps pin is this desk",
-      body: "Berkshire Hathaway HomeServices Nevada Properties · License S.0197614.LLC. Call (702) 500-1955. Dr. Duffy Group career sales: $127M+. Map, Directions, and Google Reviews stay on this URL.",
+      body: "Berkshire Hathaway HomeServices Nevada Properties · License S.0197614.LLC. Call (702) 500-1955. Dr. Duffy Group career sales: $127M+. Book a call and Google Reviews stay on this URL.",
       pins: [
         {
           name: "Call or text (702) 500-1955",
