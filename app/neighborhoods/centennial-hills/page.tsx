@@ -43,8 +43,8 @@ export default function CentennialHillsPage() {
             <HeadingPhoto path="/neighborhoods/centennial-hills" />
 
             <p className="text-xl text-slate-600">
-              Arbor View High School commute and Centennial Hills Park, 15–20
-              minutes from our office. $495K median, 25 DOM, 203 listings with{" "}
+              Arbor View High School commute and Centennial Hills Park.
+              $495K median, 25 DOM, 203 listings with{" "}
               Dr. Jan Duffy.
             </p>
             <div className="mt-8">

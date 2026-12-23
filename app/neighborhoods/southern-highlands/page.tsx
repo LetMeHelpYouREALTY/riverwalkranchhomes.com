@@ -21,7 +21,7 @@ export const metadata: Metadata = pageMetadata({
   title:
     "Southern Highlands Real Estate | Las Vegas Golf Community",
   description:
-    "Find Southern Highlands homes with Dr. Jan Duffy. I-15 south, 25–35 minutes from our office. January 2026 median $750K. Call (702) 500-1955.",
+    "Find Southern Highlands homes with Dr. Jan Duffy. I-15 south. January 2026 median $750K. Call (702) 500-1955.",
   keywords: [
     "Berkshire Hathaway HomeServices Southern Highlands",
     "Southern Highlands homes for sale",

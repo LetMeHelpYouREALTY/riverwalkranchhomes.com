@@ -32,7 +32,7 @@ export const processSteps: Record<string, ProcessCopy[]> = {
         },
         {
           title: "Two-ZIP tour, not twelve",
-          body: "Summerlin is 10–15 minutes from this pin. Henderson is 25–35. We sequence one west loop or one east loop — not both plus North Las Vegas on day one.",
+          body: "We sequence one west loop or one east loop — not both plus North Las Vegas on day one.",
         },
         {
           title: "Inspection, appraisal, and HOA docs in writing",
@@ -64,7 +64,7 @@ export const processSteps: Record<string, ProcessCopy[]> = {
         },
         {
           title: "Book the showing clock, not a random open-house hopscotch",
-          body: "Call (702) 500-1955 with the saved-search link. Same-day tours start at this pin. Do not add twelve ZIPs to one afternoon.",
+          body: "Call (702) 500-1955 with the saved-search link. Same-day tours are available. Do not add twelve ZIPs to one afternoon.",
         },
         {
           title: "Leave the offer, inspection, and keys on the buyers page",
@@ -87,7 +87,7 @@ export const processSteps: Record<string, ProcessCopy[]> = {
           body: "RealScout does matching. We write the filters or the photographer date so the file is not a slogan.",
         },
         {
-          title: "Showings or seller photos executed from this pin",
+          title: "Showings or seller photos, one loop at a time",
           body: "West loop or Henderson loop, not both plus a north-valley add-on on day one. Follow Up Boss is the CRM — native RealScout sync.",
         },
         {
@@ -110,7 +110,7 @@ export const processSteps: Record<string, ProcessCopy[]> = {
         },
         {
           title: "Referral desks for inbound California and outbound states",
-          body: "Destination agents are briefed from this office. Local showings still start at our office — 10–15 minutes to most Summerlin villages.",
+          body: "Destination agents are briefed from this office. Local showings still start at our office.",
         },
       ],
     },
@@ -170,7 +170,7 @@ export const processSteps: Record<string, ProcessCopy[]> = {
   "/luxury-homes": [
     {
       h2: "How a $1M+ listing is marketed from our office",
-      body: "Photography, gate access, and off-market windows are scoped at our office before any public caption. Drive times: Ridges 15–20 minutes, Southern Highlands 25–35, Lake Las Vegas 35–45. Call (702) 500-1955.",
+      body: "Photography, gate access, and off-market windows are scoped at our office before any public caption. Call (702) 500-1955.",
       steps: [
         {
           title: "Named brokerage on the listing agreement",

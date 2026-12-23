@@ -32,8 +32,8 @@ export const intentFaqs: Record<string, IntentFaqCopy> = {
         a: "Yes. Off-market and pocket windows are confirmed at our office. Gate codes stay off group texts. We confirm HOA vendor lists and drone rules before listing day. Call (702) 500-1955.",
       },
       {
-        q: "How far are The Ridges, Southern Highlands, and Lake Las Vegas from our office?",
-        a: "Ridges about 15–20 minutes, Southern Highlands 25–35, Lake Las Vegas 35–45. We pick one campus per afternoon so you are not recrossing the valley. Call (702) 500-1955.",
+        q: "Can we see The Ridges, Southern Highlands, and Lake Las Vegas in one day?",
+        a: "We pick one campus per afternoon so you are not recrossing the valley. Call (702) 500-1955.",
       },
     ],
   },
@@ -41,8 +41,8 @@ export const intentFaqs: Record<string, IntentFaqCopy> = {
     h2: "Day-1 Summerlin vs Day-2 Henderson — inbound questions at our office",
     items: [
       {
-        q: "What does a three-day inbound itinerary look like from our office?",
-        a: "Day 1 Summerlin (10–15 minutes from our office). Day 2 Henderson (25–35 minutes via I-215 east). Day 3 55+ or new construction if that is the brief. Video first is possible; the tour week still starts here. Call (702) 500-1955.",
+        q: "What does a three-day inbound itinerary look like?",
+        a: "Day 1 Summerlin. Day 2 Henderson. Day 3 55+ or new construction if that is the brief. Video first is possible; the tour week still starts here. Call (702) 500-1955.",
       },
       {
         q: "Which named campuses do we time on Day 1 vs Day 2?",

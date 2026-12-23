@@ -34,7 +34,7 @@ export const buyerFaqs: Record<string, BuyerFaqCopy> = {
       },
       {
         q: "How do you sequence Summerlin vs Henderson on a first-tour day?",
-        a: "Summerlin first (10–15 minutes from our office), Henderson second (25–35 minutes via I-215 east). Named campuses we time by street: Palo Verde High School, Coronado High School, Arbor View High School. No ratings. Call (702) 500-1955.",
+        a: "Summerlin first, Henderson second. Named campuses we time by street: Palo Verde High School, Coronado High School, Arbor View High School. No ratings. Call (702) 500-1955.",
       },
     ],
   },
@@ -85,7 +85,7 @@ export const buyerFaqs: Record<string, BuyerFaqCopy> = {
     items: [
       {
         q: "Do Ridges gate codes go on a group text from this luxury search page?",
-        a: "No. The Ridges is typically 15–20 minutes from our office. Gate codes and off-market windows are confirmed at our office. We do not send a PDF of 40 estates. Call (702) 500-1955.",
+        a: "No. Gate codes and off-market windows are confirmed at our office. We do not send a PDF of 40 estates. Call (702) 500-1955.",
       },
       {
         q: "What December 2025 luxury median did this page last publish?",
@@ -93,7 +93,7 @@ export const buyerFaqs: Record<string, BuyerFaqCopy> = {
       },
       {
         q: "Which luxury campuses do we sequence from our office vs a Henderson block?",
-        a: "West-valley: The Ridges from this office pin. Henderson luxury (MacDonald Highlands, Ascaya) is a separate east block. Strip corridor high-rises are a third loop. Silverado High School commute is a Henderson luxury check when the listing street pulls that way.",
+        a: "West-valley: The Ridges. Henderson luxury (MacDonald Highlands, Ascaya) is a separate east block. Strip corridor high-rises are a third loop. Silverado High School commute is a Henderson luxury check when the listing street pulls that way.",
       },
       {
         q: "How is this search page different from the /luxury-homes hub?",

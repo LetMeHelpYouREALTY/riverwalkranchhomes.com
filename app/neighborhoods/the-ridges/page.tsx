@@ -21,7 +21,7 @@ export const metadata: Metadata = pageMetadata({
   title:
     "The Ridges Real Estate | Las Vegas Luxury Real Estate",
   description:
-    "Find The Ridges homes with Dr. Jan Duffy. Guard-gated Summerlin ridge lots, 15–20 minutes from our office. Median $2.5M, 42 listings, 67 DOM (January 2026). Call (702) 500-1955.",
+    "Find The Ridges homes with Dr. Jan Duffy. Guard-gated Summerlin ridge lots. Median $2.5M, 42 listings, 67 DOM (January 2026). Call (702) 500-1955.",
   keywords: [
     "Berkshire Hathaway HomeServices The Ridges",
     "The Ridges homes for sale",
@@ -44,7 +44,7 @@ export default function TheRidgesPage() {
             <HeadingPhoto path="/neighborhoods/the-ridges" />
 
             <p className="text-xl text-slate-600">
-              Guard-gated ridge lots, 15–20 minutes from our office. $2.5M
+              Guard-gated ridge lots. $2.5M
               median, 67 DOM, 42 listings (January 2026) with{" "}
               Dr. Jan Duffy.
             </p>
@@ -120,7 +120,7 @@ export default function TheRidgesPage() {
                 Dr. Jan Duffy, licensed since 2008 · 35 years in Las Vegas, understands that luxury
                 transactions require gate lists, photography scoped in writing,
                 and addresses kept off group texts. Her referral desk
-                connects Ridges appointments from our office — typically 15–20 minutes to the guardhouse.
+                connects Ridges appointments.
               </p>
 
               <CommunityHighlights path="/neighborhoods/the-ridges" />

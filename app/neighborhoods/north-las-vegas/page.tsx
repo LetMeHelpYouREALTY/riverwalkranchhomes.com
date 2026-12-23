@@ -20,7 +20,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/neighborhoods/north-las-vegas",
   title: "North Las Vegas Real Estate | Affordable Homes",
   description:
-    "Find North Las Vegas homes with Dr. Jan Duffy. January 2026 median $385K. Named campuses and commute minutes from our office. Call (702) 500-1955.",
+    "Find North Las Vegas homes with Dr. Jan Duffy. January 2026 median $385K. Named campuses and commute times. Call (702) 500-1955.",
   keywords: [
     "Berkshire Hathaway HomeServices North Las Vegas",
     "North Las Vegas homes for sale",
@@ -44,7 +44,7 @@ export default function NorthLasVegasPage() {
 
             <p className="text-xl text-slate-600">
               $385K median, 32 DOM, 892 listings — Aliante rec vs Craig Road,
-              20–25 minutes from our office with{" "}
+              with{" "}
               Dr. Jan Duffy.
             </p>
             <div className="mt-8">

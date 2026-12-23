@@ -171,8 +171,7 @@ export default function SkyeCanyonPage() {
             </h2>
             <p className="text-xl text-blue-100 mb-8">
               Walk Skye Canyon model rows and resale streets in one northwest
-              loop. The 215 puts the community 20–25 minutes from the office
-              pin.
+              loop.
             </p>
             <CtaActions variant="onDark" />
           </section>

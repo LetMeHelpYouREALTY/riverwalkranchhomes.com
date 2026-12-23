@@ -206,15 +206,15 @@ export default function TrilogySummerlinPage() {
           {/* CTA */}
           <section className="text-center bg-gradient-to-r from-rose-600 to-pink-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Walk the Trilogy clubhouse pool 12–18 minutes from our office
+              Walk the Trilogy clubhouse pool
             </h2>
             <p className="text-xl text-rose-100 mb-8">
-              Clubhouse, spa, and Shea plan rows sit 12–18 minutes from our office. Register before walking models. Call (702)
+              Clubhouse, spa, and Shea plan rows. Register before walking models. Call (702)
               500-1955.
             </p>
             <CtaActions variant="onDark" />
             <p className="text-rose-200">
-              Clubhouse, spa, and Shea plans are 12–18 minutes from our office.
+              Clubhouse, spa, and Shea plans in one visit.
             </p>
           </section>
         </div>

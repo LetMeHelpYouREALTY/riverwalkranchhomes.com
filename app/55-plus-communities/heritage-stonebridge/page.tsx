@@ -141,7 +141,7 @@ export default function HeritageAtStonebridgePage() {
           {/* Location Benefits */}
           <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
-              Downtown Summerlin retail, 12–18 minutes from our office
+              Downtown Summerlin retail nearby
             </h2>
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-white rounded-xl p-6 border border-slate-200">
@@ -215,14 +215,13 @@ export default function HeritageAtStonebridgePage() {
               Summerlin
             </h2>
             <p className="text-xl text-purple-100 mb-8">
-              Heritage sits 10–20 minutes from our office. Tour the staffed gate
+              Tour the Heritage staffed gate
               and clubhouse with Dr. Jan Duffy, then Downtown Summerlin if time
               remains.
             </p>
             <CtaActions variant="onDark" />
             <p className="text-purple-200">
-              The Heritage gate is 12–18 minutes from our office,
-              next to Downtown Summerlin.
+              The Heritage gate is next to Downtown Summerlin.
             </p>
           </section>
         </div>

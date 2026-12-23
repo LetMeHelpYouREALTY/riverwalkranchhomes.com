@@ -326,8 +326,7 @@ export default function AboutPage() {
                   Licensed brokerage on the paperwork
                 </h3>
                 <p className="text-slate-300 text-sm">
-                  Dr. Jan Duffy handles your file personally. Our office is the
-                  Maps pin.
+                  Dr. Jan Duffy handles your file personally.
                 </p>
               </div>
               <div className="text-center">
@@ -368,7 +367,7 @@ export default function AboutPage() {
           {/* Areas Served */}
           <section className="mb-16 max-w-6xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4 text-center">
-              The Ridges, Summerlin, Henderson, NLV — commute minutes from our office
+              The Ridges, Summerlin, Henderson, NLV — commute times
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               Files start at our office. Summerlin is

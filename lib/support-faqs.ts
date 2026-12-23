@@ -22,8 +22,8 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
     h2: "Desk hours, RealScout, then the first drive — home FAQ",
     items: [
       {
-        q: "Where does a same-day Summerlin-then-Henderson tour actually start?",
-        a: "At our office. Summerlin first (10–15 minutes), Henderson second (25–35 minutes via I-215 east). Call or text (702) 500-1955.",
+        q: "How is a same-day Summerlin-then-Henderson tour ordered?",
+        a: "Summerlin first, Henderson second. Call or text (702) 500-1955 to set a time to meet.",
       },
       {
         q: "Is the live MLS search on this homepage or on /listings?",
@@ -94,7 +94,7 @@ export const supportFaqs: Record<string, SupportFaqCopy> = {
       },
       {
         q: "How do we sequence Summerlin vs Henderson after I save results?",
-        a: "Summerlin first (10–15 minutes from our office), Henderson second (25–35 minutes via I-215 east). We will not tour 12 ZIPs in one day. Named campuses we time by street: Palo Verde High School, Coronado High School. No ratings. Call (702) 500-1955.",
+        a: "Summerlin first, Henderson second. We will not tour 12 ZIPs in one day. Named campuses we time by street: Palo Verde High School, Coronado High School. No ratings. Call (702) 500-1955.",
       },
       {
         q: "Where are HOA dues checked before I write an offer from this search?",

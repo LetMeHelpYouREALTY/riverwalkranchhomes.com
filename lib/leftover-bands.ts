@@ -19,20 +19,16 @@ export type LeftoverCopy = {
 export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/": [
     {
-      h2: "GBP 4.9 on this homepage — open Google Reviews from the Maps pin, then book a call",
+      h2: "Call or book a call from this homepage",
       body: "Call (702) 500-1955. Named campuses and commute minutes beat a slogan row.",
       pins: [
-        {
-          name: "4.9 on the pin",
-          note: "Star rating cited on this page. Write the review on the Google listing that matches this NAP.",
-        },
         {
           name: "Hours",
           note: "Mon–Fri 9am–6pm, Sat 10am–4pm, Sunday by appointment.",
         },
         {
           name: "Two-ZIP clock",
-          note: "Summerlin 10–15 minutes. Henderson 25–35. We do not tour twelve ZIPs from a review caption.",
+          note: "Summerlin first, Henderson second. We do not tour twelve ZIPs in one day.",
         },
         {
           name: "License on the card",
@@ -41,8 +37,8 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       ],
     },
     {
-      h2: "Call (702) 500-1955 from this homepage — Summerlin 10–15 or Henderson 25–35 from our office",
-      body: "The Maps pin is this desk. Live MLS is RealScout. We sequence the first loop from our office. Call (702) 500-1955.",
+      h2: "Call (702) 500-1955 from this homepage — Summerlin or Henderson first",
+      body: "Live MLS is RealScout. We sequence the first loop from our office. Call (702) 500-1955.",
       pins: [
         {
           name: "Buyer file",
@@ -66,7 +62,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/55-plus-communities/sun-city-anthem": [
     {
       h2: "Anthem Center 64,000 sq ft, then Liberty, Independence, and Heritage by elevation",
-      body: "Sun City Anthem is 30–35 minutes from our office. Occupancy rules are reviewed at the desk before the Henderson drive. Call (702) 500-1955. Do not mix this with a Summerlin 55+ morning.",
+      body: "Occupancy rules are reviewed at the desk before the Henderson drive. Call (702) 500-1955. Do not mix this with a Summerlin 55+ morning.",
       pins: [
         {
           name: "Anthem Center",
@@ -138,7 +134,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       pins: [
         {
           name: "Sun City Summerlin",
-          note: "Four rec campuses. 7,700+ homes. 10–15 minutes from our office.",
+          note: "Four rec campuses. 7,700+ homes.",
         },
         {
           name: "Trilogy / Heritage",
@@ -266,7 +262,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "",
-          note: "Dr. Jan Duffy, REALTOR®. Showing access questions stay at this pin.",
+          note: "Dr. Jan Duffy, REALTOR®. Showing access questions stay with Dr. Jan.",
         },
       ],
     },
@@ -385,7 +381,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   ],
   "/listings": [
     {
-      h2: "Village cards with January 2026 medians — commute minutes from our office",
+      h2: "Village cards with January 2026 medians — commute times",
       body: "This hub is inventory. Neighborhood pages hold named campuses and parks. Filter here, then call (702) 500-1955. We will not tour twelve ZIPs in one afternoon.",
       pins: [
         {
@@ -436,7 +432,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       pins: [
         {
           name: "Brokerage on the contract",
-          note: "Samples are reviewed at this pin before you sign.",
+          note: "Samples are reviewed before you sign.",
         },
         {
           name: "Referral desk",
@@ -494,7 +490,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Shea / Pulte / Taylor Morrison",
-          note: "Trilogy, Inspirada, Cadence, Mountains Edge. One corridor per afternoon from this pin.",
+          note: "Trilogy, Inspirada, Cadence, Mountains Edge. One corridor per afternoon.",
         },
       ],
     },
@@ -508,7 +504,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "South Henderson rows",
-          note: "Inspirada and Cadence on an east clock. 25–35 minutes from our office.",
+          note: "Inspirada and Cadence on an east clock.",
         },
         {
           name: "Southwest rows",
@@ -710,7 +706,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Downsize",
-          note: "List the larger home or tour Sun City Summerlin the same afternoon — 10–15 minutes from this pin.",
+          note: "List the larger home or tour Sun City Summerlin the same afternoon.",
         },
         {
           name: "Divorce or probate",
@@ -770,7 +766,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/sellers/downsizing": [
     {
       h2: "List the larger house, then one 55+ rec campus — same afternoon from our office",
-      body: "Sun City Summerlin is 10–15 minutes from our office. Occupancy rules are reviewed before the clubhouse. Call (702) 500-1955. Do not guess at square footage you have not walked.",
+      body: "Occupancy rules are reviewed before the clubhouse. Call (702) 500-1955. Do not guess at square footage you have not walked.",
       pins: [
         {
           name: "Sun City Summerlin",
@@ -792,7 +788,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
     },
     {
       h2: "55+ rec campus, single-story, or condo sq ft — next file at our office",
-      body: "Sun City Summerlin is 10–15 minutes from our office. Occupancy rules before the clubhouse. Call (702) 500-1955. Published 55+ band on this page: $375K–$650K.",
+      body: "Occupancy rules before the clubhouse. Call (702) 500-1955. Published 55+ band on this page: $375K–$650K.",
       pins: [
         {
           name: "55+ rec",
@@ -871,7 +867,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
           note: "Published January 2026 bands ~$525K to $750K+. Robert Trent Jones Jr. card 74.1 / 140.",
         },
         {
-          name: "Two stops from this pin",
+          name: "Two stops on tour days",
           note: "Current house and next ZIP share our office as the start.",
         },
         {
@@ -1230,7 +1226,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "Trailheads and rec acres",
-          note: "Golf and hiking are compared by acreage and minutes from our office, not a slogan.",
+          note: "Golf and hiking are compared by acreage and drive time, not a slogan.",
         },
         {
           name: "Employers",
@@ -1290,7 +1286,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       pins: [
         {
           name: "Summerlin $625K",
-          note: "22 DOM on the January 2026 snapshot. 10–15 minutes from our office.",
+          note: "22 DOM on the January 2026 snapshot.",
         },
         {
           name: "Henderson $485K",
@@ -1492,7 +1488,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       pins: [
         {
           name: "ZIP and commute",
-          note: "Summerlin 10–15 minutes from our office. Henderson 25–35. Not a caption premium.",
+          note: "Compared by ZIP and commute. Not a caption premium.",
         },
         {
           name: "Beds, baths, square footage",
@@ -1579,7 +1575,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   ],
   "/contact": [
     {
-      h2: "Walk-in hours and (702) 500-1955 at our office — the Maps pin is this desk",
+      h2: "Office hours and (702) 500-1955",
       body: "Berkshire Hathaway HomeServices Nevada Properties · License S.0197614.LLC. Call (702) 500-1955. Dr. Duffy Group career sales: $127M+. Book a call and Google Reviews stay on this URL.",
       pins: [
         {
@@ -1595,8 +1591,8 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
           note: "Berkshire Hathaway HomeServices Nevada Properties · License S.0197614.LLC",
         },
         {
-          name: "Hours on the GBP listing",
-          note: "Mon–Fri 9am–6pm, Sat 10am–4pm, Sunday by appointment. Walk-ins welcome during posted hours.",
+          name: "Hours",
+          note: "Mon–Fri 9am–6pm, Sat 10am–4pm, Sunday by appointment. Call or text to set a time to meet.",
         },
       ],
     },
@@ -1617,7 +1613,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
           note: "Phone consult, showing, or our office meeting. Bring photo ID and target ZIPs.",
         },
         {
-          name: "Maps pin",
+          name: "Brokerage and license",
           note: "Berkshire Hathaway HomeServices Nevada Properties · License S.0197614.LLC.",
         },
       ],
@@ -1647,7 +1643,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       ],
     },
     {
-      h2: "Switch, AWS, and Google power campuses in Henderson — 25–35 minutes from our office",
+      h2: "Switch, AWS, and Google power campuses in Henderson",
       body: "Data-center jobs are an east-valley clock from our office. Summerlin is a separate west loop. Call (702) 500-1955. Do not stack both in one afternoon.",
       pins: [
         {
@@ -1718,7 +1714,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       pins: [
         {
           name: "Henderson",
-          note: "Inspirada, MacDonald Highlands, Green Valley Ranch. 25–35 minutes from our office.",
+          note: "Inspirada, MacDonald Highlands, Green Valley Ranch.",
         },
         {
           name: "Summerlin",
@@ -1786,7 +1782,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       pins: [
         {
           name: "The Ridges",
-          note: "15–20 minutes to the guardhouse from our office. Confirm the list that morning.",
+          note: "Confirm the list that morning.",
         },
         {
           name: "8,400 sq ft",
@@ -1852,7 +1848,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       pins: [
         {
           name: "Summerlin $628,000",
-          note: "142 sold, 21 DOM this week on this page. 10–15 minutes from our office.",
+          note: "142 sold, 21 DOM this week on this page.",
         },
         {
           name: "Henderson $487,500",
@@ -1871,7 +1867,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   ],
   "/neighborhoods": [
     {
-      h2: "Open Summerlin or Green Valley first — 10–15 vs 25–35 minutes from our office",
+      h2: "Open Summerlin or Green Valley first",
       body: "The card grid is a menu. The decision is a drive. Call (702) 500-1955. Named campuses and commute minutes are on each community page — not a slogan row.",
       pins: [
         {
@@ -1942,7 +1938,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/neighborhoods/summerlin": [
     {
       h2: "$625K median, 22 DOM, 342 listings, +6.8% YoY — Downtown Summerlin vs Red Rock from our office",
-      body: "The snapshot on this URL is not a CMA for your street. Call (702) 500-1955. Palo Verde High School commute minutes by address at our office. 10–15 minute west-valley clock.",
+      body: "The snapshot on this URL is not a CMA for your street. Call (702) 500-1955. Palo Verde High School commute minutes by address at our office.",
       pins: [
         {
           name: "Downtown Summerlin",
@@ -1966,7 +1962,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/neighborhoods/southern-highlands": [
     {
       h2: "$750K median, 35 DOM, 156 listings, +7.2% YoY — I-15 south golf-and-ridge from our office",
-      body: "Southern Highlands is 25–35 minutes via I-15 south from our office. Call (702) 500-1955. Robert Trent Jones Jr. scorecard 74.1 / 140 is on this page — HOA and golf membership rules are confirmed the week you tour.",
+      body: "Call (702) 500-1955. Robert Trent Jones Jr. scorecard 74.1 / 140 is on this page — HOA and golf membership rules are confirmed the week you tour.",
       pins: [
         {
           name: "Clubhouse / fairways",
@@ -2014,7 +2010,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/neighborhoods/centennial-hills": [
     {
       h2: "$495K median, 25 DOM, 203 listings — Arbor View High School commute from our office",
-      body: "Centennial Hills is 15–20 minutes via US-95 from our office. Call (702) 500-1955. Mountain-view lots near Centennial Hills Park vs closer-in streets toward the hospital campus — compare square footage, not a slogan.",
+      body: "Call (702) 500-1955. Mountain-view lots near Centennial Hills Park vs closer-in streets toward the hospital campus — compare square footage, not a slogan.",
       pins: [
         {
           name: "Centennial Hills Park",
@@ -2038,7 +2034,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/neighborhoods/green-valley": [
     {
       h2: "$520K median, 26 DOM, 187 listings — 1988 canopy and The District from our office",
-      body: "Green Valley is 25–35 minutes via I-215 east from our office. Call (702) 500-1955. Founded in 1988: 35-year street trees and larger lots than most newer Henderson villages. The District is the tour midpoint.",
+      body: "Call (702) 500-1955. Founded in 1988: 35-year street trees and larger lots than most newer Henderson villages. The District is the tour midpoint.",
       pins: [
         {
           name: "The District",
@@ -2086,7 +2082,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/neighborhoods/inspirada": [
     {
       h2: "$525K median, 23 DOM, 98 listings — Town Center rec on a 2,000-acre Henderson plat from our office",
-      body: "Inspirada is 30–40 minutes from our office. Call (702) 500-1955. Tours hit the central park, amenity center, and zero-entry pool in one south Henderson run. Builder registration still starts at this desk.",
+      body: "Call (702) 500-1955. Tours hit the central park, amenity center, and zero-entry pool in one south Henderson run. Builder registration still starts at this desk.",
       pins: [
         {
           name: "Town Center",
@@ -2110,7 +2106,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/neighborhoods/north-las-vegas": [
     {
       h2: "$385K median, 32 DOM, 892 listings — Aliante rec vs Craig Road from our office",
-      body: "North Las Vegas is 20–25 minutes via US-95 / I-15 from our office. Call (702) 500-1955. Aliante recreation, Craig Road employment corridors, and new-construction villages are sequenced together — not mixed with a Henderson afternoon.",
+      body: "Call (702) 500-1955. Aliante recreation, Craig Road employment corridors, and new-construction villages are sequenced together — not mixed with a Henderson afternoon.",
       pins: [
         {
           name: "Aliante rec",
@@ -2134,7 +2130,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/neighborhoods/mountains-edge": [
     {
       h2: "$475K median, 27 DOM, 234 listings — Exploration Peak then I-15/Blue Diamond from our office",
-      body: "Mountains Edge is 20–30 minutes via the southwest Beltway from our office. Call (702) 500-1955. Trailheads at Exploration Peak and tile-roof resale streets fit a single southwest loop. Strip about 15–20 minutes; Harry Reid International (LAS) about 20 minutes.",
+      body: "Call (702) 500-1955. Trailheads at Exploration Peak and tile-roof resale streets fit a single southwest loop. Strip about 15–20 minutes; Harry Reid International (LAS) about 20 minutes.",
       pins: [
         {
           name: "Exploration Peak",
@@ -2184,7 +2180,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
       pins: [
         {
           name: "View Google Reviews",
-          note: "Same pin as the footer NAP. Do not use a different street.",
+          note: "The link is in the footer on every page.",
         },
         {
           name: "Dated files",
@@ -2234,7 +2230,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "$700K / 3,000 sq ft Summerlin",
-          note: "4BR/3BA example plus cash left. 10–15 minutes from our office.",
+          note: "4BR/3BA example plus cash left.",
         },
         {
           name: "$550K Henderson 4BR",
@@ -2318,7 +2314,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   "/faq": [
     {
       h2: "Accordion closed? Call (702) 500-1955 or book Calendly at our office",
-      body: "FAQ copy is the desk version of the same questions. Bring a ZIP and a pre-approval. Our office is about 10 minutes from most Summerlin villages. Call (702) 500-1955.",
+      body: "FAQ copy is the desk version of the same questions. Bring a ZIP and a pre-approval. Call (702) 500-1955.",
       pins: [
         {
           name: "Live Q&A",
@@ -2332,16 +2328,12 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
           name: "Email",
           note: "homes@heyberkshire.com for documents. Do not send listing keys by unsecured email.",
         },
-        {
-          name: "Maps pin",
-          note: "",
-        },
       ],
     },
   ],
   "/55-plus-communities/sun-city-summerlin": [
     {
-      h2: "7,700 homes, four rec campuses, 10–15 minutes from our office",
+      h2: "7,700 homes, four rec campuses",
       body: "Highland Falls, Palm Valley, and Eagle Crest are three courses. Mountain Shadows, Sun Shadows, Pinnacle, and Desert Vista are four rec buildings. Call (702) 500-1955. HOA cited on this page: $155–$195. Age-restriction rules at our office first.",
       pins: [
         {
@@ -2365,7 +2357,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   ],
   "/55-plus-communities/trilogy-summerlin": [
     {
-      h2: "Shea clubhouse, spa, and plan rows — 12–18 minutes from our office",
+      h2: "Shea clubhouse, spa, and plan rows",
       body: "Trilogy sits on the office side of the valley. Downtown Summerlin retail is a short hop after the clubhouse. Call (702) 500-1955. HOA cited on this page: $250–$350. Register before walking models.",
       pins: [
         {
@@ -2389,7 +2381,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   ],
   "/55-plus-communities/heritage-stonebridge": [
     {
-      h2: "Staffed gate, 1,100+ homes, Downtown Summerlin retail — 12–18 minutes from our office",
+      h2: "Staffed gate, 1,100+ homes, Downtown Summerlin retail",
       body: "Guest lists are booked from our office so arrival is not improvised. Call (702) 500-1955. Published band on this page: $400K–$750K. HOA $175–$220. This is not a 7,700-home campus.",
       pins: [
         {
@@ -2413,7 +2405,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   ],
   "/55-plus-communities/solera-anthem": [
     {
-      h2: "1,200-home Henderson campus, staffed gate — 30–35 minutes from our office",
+      h2: "1,200-home Henderson campus, staffed gate",
       body: "All residents must be 55+ here — confirm the HOA occupancy rule in writing. Call (702) 500-1955. Published band on this page: $380K–$650K. HOA $170–$210. Compare Sun City Anthem on the same east clock only if that is the brief.",
       pins: [
         {
@@ -2437,7 +2429,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   ],
   "/55-plus-communities/sun-city-aliante": [
     {
-      h2: "42,000 sq ft rec, 18-hole course, 2,800+ homes — 20–25 minutes north from our office",
+      h2: "42,000 sq ft rec, 18-hole course, 2,800+ homes",
       body: "Golf and rec sit next to the Aliante retail strip. Call (702) 500-1955. Occupancy rules at our office before the north loop. Do not add Henderson the same day.",
       pins: [
         {
@@ -2461,7 +2453,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
   ],
   "/55-plus-communities/del-webb-lake-las-vegas": [
     {
-      h2: "$400K–$900K, pickleball, 320-acre lake — 35–45 minutes from our office",
+      h2: "$400K–$900K, pickleball, 320-acre lake",
       body: "Del Webb at Lake Las Vegas is a 2016-to-present 55+ campus. Occupancy at our office before the Henderson drive. Call (702) 500-1955. HOA cited on this page: $200–$280. Do not stack with a Summerlin 55+ morning.",
       pins: [
         {
@@ -2478,7 +2470,7 @@ export const leftoverBands: Record<string, LeftoverCopy[]> = {
         },
         {
           name: "East clock only",
-          note: "35–45 minutes from our office. Call (702) 500-1955.",
+          note: "Call (702) 500-1955.",
         },
       ],
     },

@@ -42,7 +42,7 @@ export default function GreenValleyPage() {
             <HeadingPhoto path="/neighborhoods/green-valley" />
 
             <p className="text-xl text-slate-600">
-              1988 tree canopy, The District midpoint, 25–35 minutes from our office. $520K median, 26 DOM with{" "}
+              1988 tree canopy, The District midpoint. $520K median, 26 DOM with{" "}
               Dr. Jan Duffy.
             </p>
             <div className="mt-8">
@@ -165,7 +165,7 @@ export default function GreenValleyPage() {
             </h2>
             <p className="text-xl text-blue-100 mb-8">
               Meet at The District, then tour Green Valley's mature-tree
-              streets. Henderson is 25–35 minutes east of our office via I-215.
+              streets.
             </p>
             <CtaActions variant="onDark" />
           </section>

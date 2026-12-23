@@ -27,7 +27,7 @@ export const metadata: Metadata = pageMetadata({
   title:
     "Summerlin Real Estate | Las Vegas Luxury Real Estate",
   description:
-    "Find Summerlin homes with Dr. Jan Duffy. Downtown Summerlin and Red Rock trailheads are 10–15 minutes from our office. January 2026 median $625K. Call (702) 500-1955.",
+    "Find Summerlin homes with Dr. Jan Duffy. Downtown Summerlin and Red Rock trailheads. January 2026 median $625K. Call (702) 500-1955.",
   keywords: [
     "Berkshire Hathaway HomeServices Summerlin",
     "Summerlin homes for sale",
@@ -145,7 +145,7 @@ export default function SummerlinPage() {
                 Valley. Red Rock Canyon trailheads sit on the same west clock as
                 the villages — hiking and bike paths minutes from listing
                 streets. With over 150 parks, 150 miles of trails, and nine golf
-                courses, we compare acreage and drive time from our office, not a
+                courses, we compare acreage and drive time, not a
                 slogan.
               </p>
               <p>
@@ -195,7 +195,7 @@ export default function SummerlinPage() {
             </h2>
             <p className="text-xl text-blue-100 mb-8">
               Tour Red Rock trailheads and Summerlin villages with Dr. Jan
-              Duffy. Same-day showings start 10–15 minutes from our office.
+              Duffy. Same-day showings are available.
             </p>
             <CtaActions variant="onDark" />
           </section>

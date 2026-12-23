@@ -23,7 +23,7 @@ export const communityHighlights: Record<string, CommunityHighlightCopy> = {
     pins: [
       {
         name: "150+ parks and 150+ trail miles",
-        note: "Howard Hughes villages share the trail spine. We walk one park and one trailhead the same afternoon as The Trails or Pueblo — typically 10–15 minutes from our office.",
+        note: "Howard Hughes villages share the trail spine. We walk one park and one trailhead the same afternoon as The Trails or Pueblo.",
       },
       {
         name: "Nine golf campuses including Red Rock Country Club",
@@ -37,7 +37,7 @@ export const communityHighlights: Record<string, CommunityHighlightCopy> = {
     pins: [
       {
         name: "About 900 custom home sites",
-        note: "Typical list prices exceed $2 million. Photography and access are scheduled from our office — usually 15–20 minutes to the guardhouse.",
+        note: "Typical list prices exceed $2 million. Photography and access are scheduled from our office.",
       },
       {
         name: "Bear's Best Golf Club inside the plat",
@@ -47,7 +47,7 @@ export const communityHighlights: Record<string, CommunityHighlightCopy> = {
   },
   "/neighborhoods/southern-highlands": {
     h3: "Fairway lots vs ridge streets on the 2,200-acre Southern Highlands plat",
-    body: "This is an I-15 south block, 25–35 minutes from our office. We do not mix it with a Summerlin village day. Fairway lots and ridge-top streets are two different showing clocks on the same plat.",
+    body: "This is an I-15 south block. We do not mix it with a Summerlin village day. Fairway lots and ridge-top streets are two different showing clocks on the same plat.",
     pins: [
       {
         name: "Robert Trent Jones Jr. course and 35,000 sq ft clubhouse",
@@ -89,7 +89,7 @@ export const communityHighlights: Record<string, CommunityHighlightCopy> = {
   },
   "/neighborhoods/green-valley": {
     h3: "1988 street trees plus golf-course lots — Green Valley plats that new Henderson rows do not copy",
-    body: "Founded in 1988. 35-year canopy and larger lots than most newer Henderson villages. The District is the tour midpoint, 25–35 minutes via I-215 east from our office.",
+    body: "Founded in 1988. 35-year canopy and larger lots than most newer Henderson villages. The District is the tour midpoint.",
     pins: [
       {
         name: "35-year street trees and larger lots",
@@ -103,7 +103,7 @@ export const communityHighlights: Record<string, CommunityHighlightCopy> = {
   },
   "/neighborhoods/henderson": {
     h3: "Water Street civic row vs MacDonald Highlands custom lots — two Henderson scales",
-    body: "Henderson is Nevada's second-largest city, 25–35 minutes from our office. We pick two contrasting villages on the first east day so you are not listing every mall. 60+ city parks sit under the civic layer.",
+    body: "Henderson is Nevada's second-largest city. We pick two contrasting villages on the first east day so you are not listing every mall. 60+ city parks sit under the civic layer.",
     pins: [
       {
         name: "Water Street District",
@@ -117,7 +117,7 @@ export const communityHighlights: Record<string, CommunityHighlightCopy> = {
   },
   "/neighborhoods/inspirada": {
     h3: "Toll Brothers and Lennar rows around a 2,000-acre rec campus",
-    body: "Inspirada is 30–40 minutes from our office. The rec campus is the point of the drive. Builder registration still starts at the west-valley office.",
+    body: "The rec campus is the point of the drive. Builder registration still starts at the west-valley office.",
     pins: [
       {
         name: "Town Center resort pool and 10+ miles of paths",
@@ -145,7 +145,7 @@ export const communityHighlights: Record<string, CommunityHighlightCopy> = {
   },
   "/neighborhoods/mountains-edge": {
     h3: "Blue Diamond access and Rhodes Ranch golf — Mountains Edge pins that are not the summit trail",
-    body: "Southwest loop, 20–30 minutes via the Beltway from the GBP pin. Exploration Peak acreage is covered in the parks section. Here we pin freeway access and nearby golf so the plat is not one park caption.",
+    body: "Southwest loop. Exploration Peak acreage is covered in the parks section. Here we pin freeway access and nearby golf so the plat is not one park caption.",
     pins: [
       {
         name: "I-15 / Blue Diamond commute pin",

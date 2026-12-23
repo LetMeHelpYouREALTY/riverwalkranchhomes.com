@@ -120,7 +120,7 @@ export default function HendersonPage() {
               <p>
                 <strong>Henderson</strong> is Nevada's second-largest city with
                 over 320,000 residents. Compare streets by square footage, HOA
-                dues, parks, and commute minutes from our office—not
+                dues, parks, and commute times—not
                 by slogan. Dr. Jan Duffy, licensed since 2008 · 35 years in Las Vegas, brings
                 unmatched expertise to every transaction.
               </p>
@@ -139,7 +139,7 @@ export default function HendersonPage() {
                 the waterfront properties at
                 <strong> Lake Las Vegas</strong>—Green Valley, Inspirada,
                 MacDonald Highlands, and the 320-acre lake are compared by
-                square footage, HOA packet, and drive time from our office.
+                square footage, HOA packet, and drive time.
                 {" "}
                 <strong>Dr. Jan Duffy</strong> knows each of these communities intimately.
               </p>

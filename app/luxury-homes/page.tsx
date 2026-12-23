@@ -62,7 +62,7 @@ const luxuryNeighborhoods = [
     location: "Henderson",
     priceRange: "$1.5M - $10M+",
     description:
-      "Hillside Henderson lots, Dragon Ridge Country Club, and Strip-view streets. $1.5M–$10M+ published band. 25–35 minutes from our office.",
+      "Hillside Henderson lots, Dragon Ridge Country Club, and Strip-view streets. $1.5M–$10M+ published band.",
     features: [
       "Hillside location",
       "Strip views",
@@ -215,7 +215,7 @@ export default function LuxuryHomesPage() {
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               Guard-gated, golf-course, and lakefront luxury product is compared
-              by square footage, HOA packet, and drive time from our office—not
+              by square footage, HOA packet, and drive time—not
               by slogan. From The Ridges to Southern Highlands to Lake Las
               Vegas, we sequence one campus per afternoon.
             </p>

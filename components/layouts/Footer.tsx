@@ -169,7 +169,7 @@ export default function Footer() {
                 </a>
               </li>
               <li className="flex items-center text-slate-400 text-xs pl-8">
-                Office (GBP): {officePhone.display}
+                Office: {officePhone.display}
               </li>
               <li className="flex items-center">
                 <Mail

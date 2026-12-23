@@ -18,7 +18,6 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     body: "From our office we typically start in The Trails or Pueblo, then loop Red Rock Country Club if the budget includes golf-course streets. Palo Verde High School commute minutes are mapped to each listing before we leave the office.",
     facts: [
       "150+ parks and 150+ miles of trails inside the Howard Hughes villages",
-      "10–15 minute drive from the GBP office pin to most Summerlin streets",
       "Median about $625,000 (January 2026); The Ridges and RCC list much higher",
     ],
     h3: "Red Rock trailheads and named campuses on the same loop",
@@ -27,7 +26,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/neighborhoods/the-ridges": {
     h2: "Guard-gate timing for The Ridges estate showings",
-    body: "Ridges appointments are booked from our office so gate lists and off-market windows are confirmed before we drive. Typical run is 15–20 minutes from our office. We do not text estate addresses on unsecured threads.",
+    body: "Ridges appointments are booked from our office so gate lists and off-market windows are confirmed before we drive. We do not text estate addresses on unsecured threads.",
     facts: [
       "Custom estates, golf, and ridge-top views above Red Rock Country Club",
       "Guard-gate check-in coordinated the morning of the tour",
@@ -39,7 +38,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/neighborhoods/southern-highlands": {
     h2: "South-valley golf and ridge streets in one tour block",
-    body: "Southern Highlands is 25–35 minutes via I-15 south from our office. We group golf-course fairway lots and ridge-top streets into one south-valley block so you are not crossing the valley twice.",
+    body: "We group golf-course fairway lots and ridge-top streets into one south-valley block so you are not crossing the valley twice.",
     facts: [
       "Championship golf, clubhouse, and ridge-top custom homes",
       "Typical Strip drive about 15 minutes once you are on I-15",
@@ -51,7 +50,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/neighborhoods/skye-canyon": {
     h2: "Skye Canyon model rows and resale streets in one northwest loop",
-    body: "Skye Canyon is 20–25 minutes via the 215 from our office. Builder registration happens at the office first. Then we walk model rows and adjacent resale streets without a second freeway hop.",
+    body: "Builder registration happens at the office first. Then we walk model rows and adjacent resale streets without a second freeway hop.",
     facts: [
       "New construction plus resales next to Skye Center and trailheads",
       "Floyd Lamb Park sits immediately west of the villages",
@@ -62,8 +61,8 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
       "Resort pool, splash pad, sports courts, and desert trails are the amenity core. Call (702) 500-1955 to register and tour the same day.",
   },
   "/neighborhoods/centennial-hills": {
-    h2: "Mountain-view streets near Floyd Lamb from the office pin",
-    body: "Centennial Hills is 15–20 minutes via US-95 from our office. We compare mountain-view lots near Centennial Hills Park with closer-in streets toward the hospital campus, then map Arbor View High School commute minutes by address.",
+    h2: "Mountain-view streets near Floyd Lamb",
+    body: "We compare mountain-view lots near Centennial Hills Park with closer-in streets toward the hospital campus, then map Arbor View High School commute minutes by address.",
     facts: [
       "Northwest Las Vegas with US-95 access and desert mountain backdrop",
       "Centennial Center retail and Centennial Hills Park on the same loop",
@@ -87,7 +86,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/neighborhoods/inspirada": {
     h2: "Inspirada amenity center and builder rows as a south Henderson block",
-    body: "Inspirada is 30–40 minutes from our office. Tours hit the central park, amenity center, zero-entry pool, and builder/resale rows in one south Henderson run.",
+    body: "Tours hit the central park, amenity center, zero-entry pool, and builder/resale rows in one south Henderson run.",
     facts: [
       "Median about $525,000 (January 2026)",
       "Central park, walking paths, and resort-style rec campus",
@@ -99,11 +98,10 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/neighborhoods/henderson": {
     h2: "Henderson villages sequenced from one west-valley start",
-    body: "Green Valley, Anthem, Inspirada, Water Street, and Lake Las Vegas are not interchangeable. From our office we pick two contrasting villages and tour them as a 25–35 minute east run so you compare trees vs new rec campuses in one afternoon.",
+    body: "Green Valley, Anthem, Inspirada, Water Street, and Lake Las Vegas are not interchangeable. We pick two contrasting villages and tour them as one east run so you compare trees vs new rec campuses in one afternoon.",
     facts: [
       "Nevada's second-largest city; 60+ parks and 15–25 minute Strip drives by village",
       "Coronado High School commute is a common Henderson comparison",
-      "Office NAP matches Google Business: our office",
     ],
     h3: "Which Henderson village first",
     h3Body:
@@ -111,7 +109,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/neighborhoods/mountains-edge": {
     h2: "Exploration Peak trails and southwest resales in one loop",
-    body: "Mountains Edge is 20–30 minutes via the southwest Beltway from the GBP pin. Trailheads at Exploration Peak and tile-roof resale streets fit a single southwest loop.",
+    body: "Trailheads at Exploration Peak and tile-roof resale streets fit a single southwest loop.",
     facts: [
       "I-215 / I-15 access: Strip about 15–20 minutes, airport about 20 minutes",
       "Parks, desert trails, and newer construction mix",
@@ -135,7 +133,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/55-plus-communities/sun-city-summerlin": {
     h2: "Three golf campuses and four rec centers without a long freeway run",
-    body: "Sun City Summerlin is 10–15 minutes from our office. Highland Falls, Palm Valley, and Eagle Crest plus Mountain Shadows, Sun Shadows, Pinnacle, and Desert Vista rec centers can be previewed in one west-valley afternoon.",
+    body: "Highland Falls, Palm Valley, and Eagle Crest plus Mountain Shadows, Sun Shadows, Pinnacle, and Desert Vista rec centers can be previewed in one west-valley afternoon.",
     facts: [
       "About 7,700 homes; prices typically $320,000–$850,000",
       "HOA about $155–$195/month (confirm current packet)",
@@ -147,7 +145,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/55-plus-communities/sun-city-anthem": {
     h2: "Anthem Center and upper-elevation streets as a Henderson 55+ block",
-    body: "Sun City Anthem is 30–35 minutes from our office. Anthem Center, golf, and upper-elevation streets are one Henderson 55+ block—not mixed with Summerlin 55+ the same morning.",
+    body: "Anthem Center, golf, and upper-elevation streets are one Henderson 55+ block—not mixed with Summerlin 55+ the same morning.",
     facts: [
       "Del Webb 55+ campus in Henderson with golf and rec",
       "McCullough Range views on many upper streets",
@@ -159,7 +157,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/55-plus-communities/trilogy-summerlin": {
     h2: "Trilogy clubhouse, spa, and Shea plans on the office side of the valley",
-    body: "Trilogy at Summerlin is 12–18 minutes from our office. Clubhouse, spa, and Shea Homes plan rows sit on the same west-valley side as our office—no Henderson freeway tax.",
+    body: "Clubhouse, spa, and Shea Homes plan rows sit on the west side of the valley—no Henderson freeway drive.",
     facts: [
       "Shea 55+ campus with resort clubhouse and pool terrace",
       "Downtown Summerlin retail is a short hop after the clubhouse",
@@ -171,7 +169,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/55-plus-communities/heritage-stonebridge": {
     h2: "24/7 gate and Downtown Summerlin retail from our office",
-    body: "Heritage at Stonebridge is 12–18 minutes from the GBP office. The staffed gate and Downtown Summerlin retail are a short west-valley hop—useful if you want 55+ with a Summerlin ZIP and a gate, not a 7,700-home campus.",
+    body: "The staffed gate and Downtown Summerlin retail are a short west-valley hop—useful if you want 55+ with a Summerlin ZIP and a gate, not a 7,700-home campus.",
     facts: [
       "Smaller 55+ campus with a staffed gate",
       "Downtown Summerlin shops and dining next door",
@@ -183,7 +181,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/55-plus-communities/solera-anthem": {
     h2: "Solera's 1,200-home campus toured with nearby Anthem parks",
-    body: "Solera at Anthem is 30–35 minutes from our office. This smaller 55+ campus (about 1,200 homes) is toured with nearby Anthem parks rather than hopscotching the whole valley. All residents must be 55+ here—confirm the HOA occupancy rule in writing.",
+    body: "This smaller 55+ campus (about 1,200 homes) is toured with nearby Anthem parks rather than hopscotching the whole valley. All residents must be 55+ here—confirm the HOA occupancy rule in writing.",
     facts: [
       "Typical list range about $380,000–$650,000",
       "HOA often cited about $170–$210/month (confirm packet)",
@@ -195,7 +193,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/55-plus-communities/sun-city-aliante": {
     h2: "18-hole course and rec campus next to the Aliante retail strip",
-    body: "Sun City Aliante is 20–25 minutes from our office. The golf course and rec campus sit next to Aliante retail for a compact north tour—no need to add Henderson the same day.",
+    body: "The golf course and rec campus sit next to Aliante retail for a compact north tour—no need to add Henderson the same day.",
     facts: [
       "North Las Vegas 55+ with golf and rec in one campus",
       "Aliante Casino and retail strip adjacent",
@@ -207,7 +205,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/55-plus-communities/del-webb-lake-las-vegas": {
     h2: "Lake-adjacent Del Webb plans as an east-Henderson half day",
-    body: "Del Webb at Lake Las Vegas is 35–45 minutes from the office pin. Lake-adjacent plans and Reflection Bay golf are blocked as an east-Henderson half day so you are not mixing Summerlin 55+ into the same morning.",
+    body: "Lake-adjacent plans and Reflection Bay golf are blocked as an east-Henderson half day so you are not mixing Summerlin 55+ into the same morning.",
     facts: [
       "Henderson lake setting with golf and Del Webb plans",
       "Longer drive is the trade for water and golf context",
@@ -218,8 +216,8 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
       "See the lake and golf setting, then walk interiors. Call (702) 500-1955.",
   },
   "/": {
-    h2: "Same-day Summerlin-then-Henderson routing from the Maps pin",
-    body: "Buyer and seller appointments start at our office. We loop Summerlin first (10–15 minutes) and Henderson second (25–35 minutes) so you are not crisscrossing I-15.",
+    h2: "Same-day Summerlin-then-Henderson routing",
+    body: "We loop Summerlin first and Henderson second so you are not crisscrossing I-15.",
     facts: [
       "Call or text (702) 500-1955",
       "Call or text (702) 500-1955 for a same-day showing window",
@@ -231,7 +229,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/about": {
     h2: "Meet Dr. Jan Duffy at our office, not a call center",
-    body: "Appointments are held at our office unless we meet at a listing. The west-valley office is the Google Business pin—walk in during posted hours or book Calendly.",
+    body: "Appointments are held at our office unless we meet at a listing. Call or text to set a time to meet, or book Calendly.",
     facts: [
       "Agent: Dr. Jan Duffy, REALTOR®",
       "Markets: Las Vegas, Henderson, Summerlin",
@@ -303,7 +301,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/listings": {
     h2: "Live MLS search, then a sequenced tour from our office",
-    body: "Save RealScout results on this page, then we sequence Summerlin, Henderson, or 55+ stops from the office pin. This hub is the search chassis—not a copy of the buyer-process page.",
+    body: "Save RealScout results on this page, then we sequence Summerlin, Henderson, or 55+ stops. This hub is the search chassis—not a copy of the buyer-process page.",
     facts: [
       "Agent ID QWdlbnQtMjI1MDUw on RealScout widgets",
       "MLS disclaimer and listing attribution stay visible",
@@ -343,7 +341,6 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     facts: [
       "Named campuses and commute minutes, not school ratings as slogans",
       "Call (702) 500-1955 to start",
-      "NAP matches Google Business",
     ],
     h3: "Keys-on-the-counter is the last step, not the first",
     h3Body:
@@ -375,7 +372,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/buyers/luxury-homes-las-vegas": {
     h2: "Private luxury search—gate codes stay off group texts",
-    body: "The Ridges is about 15–20 minutes from our office. Gate codes and off-market times are confirmed here. This page is the buyer luxury search; the /luxury-homes hub is listing-or-search intake for either side.",
+    body: "Gate codes and off-market times are confirmed here. This page is the buyer luxury search; the /luxury-homes hub is listing-or-search intake for either side.",
     facts: [
       "H1 on this URL: Private Luxury Home Search in Las Vegas",
       "Silverado High School commute is a Henderson luxury check when relevant",
@@ -401,7 +398,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     h2: "Sale and purchase timed from one west-valley start",
     body: "We map your current home and your next ZIP so both tours share our office as the start. Contingent vs non-contingent is a numbers conversation, not a pep talk.",
     facts: [
-      "Two stops from this pin on tour days",
+      "Two stops on tour days",
       "Palo Verde vs Coronado commute if campuses matter to the next house",
       "Call (702) 500-1955",
     ],
@@ -411,7 +408,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/sellers/downsizing": {
     h2: "List the larger home or tour 55+ the same day from our office",
-    body: "Sun City Summerlin is 10–15 minutes from our office. We can list the larger home and preview 55+ campuses the same afternoon so you are not guessing at square footage you have not walked.",
+    body: "We can list the larger home and preview 55+ campuses the same afternoon so you are not guessing at square footage you have not walked.",
     facts: [
       "HOA-maintained 55+ vs a smaller resale with a yard",
       "Age-restriction rules reviewed before you tour",
@@ -446,7 +443,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
   },
   "/relocation": {
     h2: "Three-day inbound itinerary: Summerlin, then Henderson",
-    body: "Inbound relocation planning starts at this pin. We build a three-day Summerlin-then-Henderson itinerary so you are not crisscrossing the valley on a two-day house-hunting trip.",
+    body: "Inbound relocation planning starts with a call. We build a three-day Summerlin-then-Henderson itinerary so you are not crisscrossing the valley on a two-day house-hunting trip.",
     facts: [
       "Palo Verde High School and Coronado High School commute mapping",
       "HOA dues and park acreage as comparison points",

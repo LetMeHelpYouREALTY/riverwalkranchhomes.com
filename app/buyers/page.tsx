@@ -54,7 +54,7 @@ const neighborhoods = [
     name: "Summerlin",
     price: "$625K",
     description:
-      "10–15 minutes from our office. Red Rock trailheads and Downtown Summerlin on the same west clock.",
+      "Red Rock trailheads and Downtown Summerlin on the same west clock.",
   },
   {
     name: "Henderson",
@@ -189,7 +189,7 @@ export default function BuyersPage() {
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               Published January 2026 bands, not a live quote. Square footage,
-              HOA dues, and commute minutes from our office beat a
+              HOA dues, and commute times beat a
               slogan. Named campuses are mapped by address at ccsd.net/zoning.
             </p>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">

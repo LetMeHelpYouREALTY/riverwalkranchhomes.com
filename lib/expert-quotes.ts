@@ -49,12 +49,12 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/neighborhoods/henderson": {
     h2: "Two Henderson villages, one east afternoon",
     quote:
-      "I pick Green Valley trees or Inspirada rec — not both plus Water Street on the first east day. Our office is 25–35 minutes west. Square footage, HOA dues, and park acreage are the comparison points. Call (702) 500-1955 with the commute target.",
+      "I pick Green Valley trees or Inspirada rec — not both plus Water Street on the first east day. Square footage, HOA dues, and park acreage are the comparison points. Call (702) 500-1955 with the commute target.",
   },
   "/neighborhoods/inspirada": {
     h2: "Town Center pool before any builder model",
     quote:
-      "Inspirada is 30–40 minutes from our office. Walk the resort pool and trail loop before Toll Brothers or Lennar rows if you have not registered Dr. Jan. St. Rose Siena is the hospital pin on that Henderson clock.",
+      "Walk the resort pool and trail loop before Toll Brothers or Lennar rows if you have not registered Dr. Jan. St. Rose Siena is the hospital pin on that Henderson clock.",
   },
   "/neighborhoods/north-las-vegas": {
     h2: "Aliante first when the ZIP is North Las Vegas",
@@ -74,17 +74,17 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/55-plus-communities/sun-city-summerlin": {
     h2: "One rec building and one course — not 7,700 homes in a blur",
     quote:
-      "Mountain Shadows, Sun Shadows, Pinnacle, and Desert Vista are four rec campuses. Highland Falls, Palm Valley, and Eagle Crest are three courses. I pick one of each per visit. Our office is 10–15 minutes.",
+      "Mountain Shadows, Sun Shadows, Pinnacle, and Desert Vista are four rec campuses. Highland Falls, Palm Valley, and Eagle Crest are three courses. I pick one of each per visit.",
   },
   "/55-plus-communities/sun-city-anthem": {
     h2: "Anthem Center first — 64,000 sq ft before any golf add-on",
     quote:
-      "30–35 minutes from our office. Anthem Center is the indoor/outdoor rec campus. Anthem Country Club and Revere Golf Club are named separately. McCullough Range views vary by block — measure from the listing.",
+      "Anthem Center is the indoor/outdoor rec campus. Anthem Country Club and Revere Golf Club are named separately. McCullough Range views vary by block — measure from the listing.",
   },
   "/55-plus-communities/trilogy-summerlin": {
     h2: "Club restaurant and spa — not a four-building Sun City campus",
     quote:
-      "Trilogy sits 10–20 minutes from our office. Rec is clubhouse-scale: restaurant, spa, pool terrace. I do not mix this with a Henderson Anthem day. Call (702) 500-1955 to sequence the west-valley stop.",
+      "Rec is clubhouse-scale: restaurant, spa, pool terrace. I do not mix this with a Henderson Anthem day. Call (702) 500-1955 to sequence the west-valley stop.",
   },
   "/55-plus-communities/heritage-stonebridge": {
     h2: "Staffed gate, then Downtown Summerlin",
@@ -99,7 +99,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/55-plus-communities/sun-city-aliante": {
     h2: "North Las Vegas rec — not a Summerlin clone",
     quote:
-      "Aliante rec and golf sit with Craig Road employers. I do not pair this with Sun City Summerlin the same afternoon. Our office is a west-valley start; the northwest loop is its own drive. Call (702) 500-1955.",
+      "Aliante rec and golf sit with Craig Road employers. I do not pair this with Sun City Summerlin the same afternoon. Call (702) 500-1955.",
   },
   "/55-plus-communities/del-webb-lake-las-vegas": {
     h2: "Lake path at 35–45 minutes — not a west-valley add-on",
@@ -107,17 +107,17 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
       "MonteLago, the shoreline walk, and the Del Webb clubhouse are the pins. I do not add Sun City Summerlin on the same day. Measure the lake path from the listing, not the marketing aerial.",
   },
   "/": {
-    h2: "Same-day routing starts at the Maps pin, not a call center",
+    h2: "Same-day routing with Dr. Jan, not a call center",
     quote:
       "Buyer and seller appointments start at our office. Summerlin first, Henderson second, so you are not crisscrossing I-15. Call or text (702) 500-1955.",
   },
   "/about": {
     h2: "Appointments are at our office",
     quote:
-      "I do not route you through a call center. Walk in during posted hours or book Calendly. Bring pre-approval or an APN. Call (702) 500-1955 for a Sunday window.",
+      "I do not route you through a call center. Call or text to set a time, or book Calendly. Bring pre-approval or an APN. Call (702) 500-1955 for a Sunday window.",
   },
   "/contact": {
-    h2: "Walk-ins and Calendly showings use the same pin",
+    h2: "Calendly showings and documents",
     quote:
       "Documents go to homes@heyberkshire.com. Do not send listing keys by unsecured email. Call or text (702) 500-1955.",
   },
@@ -129,7 +129,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/faq": {
     h2: "Bring a ZIP and a pre-approval to the live Q&A",
     quote:
-      "FAQ copy is the desk version of the same questions. Named campuses and commute minutes replace slogans. Call (702) 500-1955. Our office is 10 minutes from most Summerlin villages.",
+      "FAQ copy is the desk version of the same questions. Named campuses and commute minutes replace slogans. Call (702) 500-1955.",
   },
   "/services": {
     h2: "Buy, sell, 55+, and relocation paperwork share one desk",
@@ -189,7 +189,7 @@ export const expertQuotes: Record<string, ExpertQuoteCopy> = {
   "/sellers/downsizing": {
     h2: "List the larger home or tour 55+ the same day",
     quote:
-      "Sun City Summerlin is 10–15 minutes from our office. We can list photos in the morning and walk a rec campus after. Occupancy rules are reviewed at the desk first. Call (702) 500-1955.",
+      "We can list photos in the morning and walk a rec campus after. Occupancy rules are reviewed at the desk first. Call (702) 500-1955.",
   },
   "/sellers/relocation": {
     h2: "One calendar for the Las Vegas sale and the destination purchase",

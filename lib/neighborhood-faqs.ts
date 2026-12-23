@@ -26,8 +26,8 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
     h2: "Which two villages should we time from our office first?",
     items: [
       {
-        q: "Which Las Vegas neighborhoods should I compare first from the office pin?",
-        a: "Start with commute from our office, then HOA dues and home size. Summerlin villages are typically 10–15 minutes. Green Valley is a 25–35 minute I-215 east run. January 2026 medians already published on those pages: Summerlin about $625,000, Henderson about $485,000, North Las Vegas about $385,000. Call (702) 500-1955.",
+        q: "Which Las Vegas neighborhoods should I compare first?",
+        a: "Start with commute, then HOA dues and home size. January 2026 medians already published on those pages: Summerlin about $625,000, Henderson about $485,000, North Las Vegas about $385,000. Call (702) 500-1955.",
       },
       {
         q: "Can Dr. Jan Duffy tour more than one village in a day?",
@@ -47,8 +47,8 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
     h2: "Summerlin questions we actually answer before we leave our office",
     items: [
       {
-        q: "How long is a Summerlin village tour from our office?",
-        a: "Most Summerlin streets are 10–15 minutes from our office. We typically start in The Trails or Pueblo, time Palo Verde High School on Pavilion Center Drive, then add Red Rock Canyon Scenic Drive on the west end of the same loop. Call (702) 500-1955.",
+        q: "How does a Summerlin village tour work?",
+        a: "We typically start in The Trails or Pueblo, time Palo Verde High School on Pavilion Center Drive, then add Red Rock Canyon Scenic Drive on the west end of the same loop. Call (702) 500-1955.",
       },
       {
         q: "What January 2026 median was published for Summerlin on this page?",
@@ -60,7 +60,7 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
       },
       {
         q: "What makes a Summerlin loop different from a Henderson day?",
-        a: "Summerlin is a west-valley loop from the GBP office pin: 150+ parks, 150+ miles of trails, Palo Verde High School, and Red Rock trailheads. Henderson is a 25–35 minute I-215 east run with Green Valley High School or Coronado High School timed by street. Call (702) 500-1955 to book one afternoon, not two slogans.",
+        a: "Summerlin is a west-valley loop: 150+ parks, 150+ miles of trails, Palo Verde High School, and Red Rock trailheads. Henderson is an I-215 east run with Green Valley High School or Coronado High School timed by street. Call (702) 500-1955 to book one afternoon, not two slogans.",
       },
     ],
   },
@@ -89,8 +89,8 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
     h2: "I-15 south questions: clubhouse, Harry Reid, and our office",
     items: [
       {
-        q: "How far is Southern Highlands from our office versus Harry Reid?",
-        a: "The office run is 25–35 minutes via I-15 south from our office. Once you are on I-15, Harry Reid International was previously published at about 10 miles / 15 minutes off-peak. The Strip was about 8 miles / 12 minutes off-peak. Call (702) 500-1955 to keep golf and ridge streets in one south-valley block.",
+        q: "How far is Southern Highlands from Harry Reid?",
+        a: "Once you are on I-15, Harry Reid International was previously published at about 10 miles / 15 minutes off-peak. The Strip was about 8 miles / 12 minutes off-peak. Call (702) 500-1955 to keep golf and ridge streets in one south-valley block.",
       },
       {
         q: "What January 2026 median was published for Southern Highlands?",
@@ -132,7 +132,7 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
     items: [
       {
         q: "Is Centennial Hills a US-95 loop from our office or a 215 hop?",
-        a: "US-95 from our office is typically 15–20 minutes. We compare mountain-view lots near Centennial Hills Park with closer-in streets toward the hospital campus, then map Arbor View High School by address. Call (702) 500-1955.",
+        a: "We compare mountain-view lots near Centennial Hills Park with closer-in streets toward the hospital campus, then map Arbor View High School by address. Call (702) 500-1955.",
       },
       {
         q: "What January 2026 median was published for Centennial Hills?",
@@ -153,7 +153,7 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
     items: [
       {
         q: "Do Green Valley tours meet at The District or at our office?",
-        a: "Either. The office run is 25–35 minutes via I-215 east from our office. The District at Green Valley Ranch is the practical midpoint for listing tours. Call (702) 500-1955 and we will pick the start that saves a freeway hop.",
+        a: "Either. The District at Green Valley Ranch is the practical midpoint for listing tours. Call (702) 500-1955 and we will pick the start that saves a freeway hop.",
       },
       {
         q: "What January 2026 median and days on market were published for Green Valley?",
@@ -194,8 +194,8 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
     h2: "Inspirada rec campus vs Green Valley trees — same east day",
     items: [
       {
-        q: "Is Inspirada a same-day add-on after Green Valley from our office?",
-        a: "Yes. Inspirada is 30–40 minutes from our office. Green Valley was previously about 5 miles / 10 minutes from Inspirada streets. Tours hit the central park and amenity campus, then The District if you want 35-year-old trees the same afternoon. Call (702) 500-1955.",
+        q: "Is Inspirada a same-day add-on after Green Valley?",
+        a: "Yes. Green Valley was previously about 5 miles / 10 minutes from Inspirada streets. Tours hit the central park and amenity campus, then The District if you want 35-year-old trees the same afternoon. Call (702) 500-1955.",
       },
       {
         q: "What January 2026 median was published for Inspirada?",
@@ -216,7 +216,7 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
     items: [
       {
         q: "Is Aliante sequenced with Craig Road from our office?",
-        a: "Yes. North Las Vegas is 20–25 minutes via US-95 / I-15 from our office. Aliante recreation is the north anchor; Craig Road employment corridors and new-construction villages are sequenced on the same tour. Call (702) 500-1955.",
+        a: "Yes. Aliante recreation is the north anchor; Craig Road employment corridors and new-construction villages are sequenced on the same tour. Call (702) 500-1955.",
       },
       {
         q: "What January 2026 median was published for North Las Vegas?",
@@ -237,7 +237,7 @@ export const neighborhoodFaqs: Record<string, NeighborhoodFaqCopy> = {
     items: [
       {
         q: "Do Mountains Edge tours start at Exploration Peak or at our office?",
-        a: "Our office first (20–30 minutes via the southwest Beltway), then Exploration Peak Park as the trailhead pin on the same showing block. Call (702) 500-1955. Southern Highlands Golf Club is about 5 miles / 10 minutes if you want a southwest golf comparison the same day.",
+        a: "Exploration Peak Park is the trailhead pin on the showing block. Call (702) 500-1955. Southern Highlands Golf Club is about 5 miles / 10 minutes if you want a southwest golf comparison the same day.",
       },
       {
         q: "What January 2026 median was published for Mountains Edge?",

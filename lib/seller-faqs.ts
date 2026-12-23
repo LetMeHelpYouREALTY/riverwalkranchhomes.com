@@ -51,7 +51,7 @@ export const sellerFaqs: Record<string, SellerFaqCopy> = {
       },
       {
         q: "Do we list blind and then shop, or see the next street first?",
-        a: "See the next street before you price the current one, or at least the same week. Two stops from this pin on tour days. Call (702) 500-1955.",
+        a: "See the next street before you price the current one, or at least the same week. Two stops on tour days. Call (702) 500-1955.",
       },
       {
         q: "Which named campuses do we map if the next house is Summerlin vs Henderson?",
@@ -64,7 +64,7 @@ export const sellerFaqs: Record<string, SellerFaqCopy> = {
     items: [
       {
         q: "Can we list the larger home and preview 55+ the same afternoon?",
-        a: "Yes. Sun City Summerlin is 10–15 minutes from our office. We can list the larger home and walk a rec campus the same day so you are not guessing at square footage you have not measured. Call (702) 500-1955.",
+        a: "Yes. We can list the larger home and walk a rec campus the same day so you are not guessing at square footage you have not measured. Call (702) 500-1955.",
       },
       {
         q: "What net-equity range did this page last publish for a 4–5 bedroom to 55+ move?",

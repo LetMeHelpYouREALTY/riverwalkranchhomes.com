@@ -24,11 +24,11 @@ export type FiftyFiveFaqCopy = {
 
 export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
   "/55-plus-communities": {
-    h2: "Which 55+ campus do we time first from our office?",
+    h2: "Which 55+ campus do we tour first?",
     items: [
       {
-        q: "Which 55+ campus do we time first from our office?",
-        a: "Sun City Summerlin is 10–15 minutes from our office. Anthem campuses are 30–35 minutes. We review HOA packets and HOPA occupancy rules at the desk before we drive to clubhouses. Call (702) 500-1955.",
+        q: "Which 55+ campus do we tour first?",
+        a: "Sun City Summerlin first, then the Anthem campuses in Henderson. We review HOA packets and HOPA occupancy rules at the desk before we drive to clubhouses. Call (702) 500-1955.",
       },
       {
         q: "What HOPA occupancy rule do you review before a clubhouse tour?",
@@ -49,7 +49,7 @@ export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
     items: [
       {
         q: "Can we preview rec centers and golf campuses in one west-valley afternoon?",
-        a: "Yes. Sun City Summerlin is 10–15 minutes from our office. Highland Falls, Palm Valley, and Eagle Crest plus Mountain Shadows, Sun Shadows, Pinnacle, and Desert Vista rec centers can be sequenced the same afternoon. Call (702) 500-1955.",
+        a: "Yes. Highland Falls, Palm Valley, and Eagle Crest plus Mountain Shadows, Sun Shadows, Pinnacle, and Desert Vista rec centers can be sequenced the same afternoon. Call (702) 500-1955.",
       },
       {
         q: "What January 2026 price and HOA range was published for Sun City Summerlin?",
@@ -70,7 +70,7 @@ export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
     items: [
       {
         q: "Is Sun City Anthem a same-morning add-on after Summerlin 55+?",
-        a: "No. Sun City Anthem is 30–35 minutes from our office. Anthem Center, golf, and upper-elevation streets are one Henderson 55+ block — not mixed with Summerlin 55+ the same morning. Call (702) 500-1955.",
+        a: "No. Anthem Center, golf, and upper-elevation streets are one Henderson 55+ block — not mixed with Summerlin 55+ the same morning. Call (702) 500-1955.",
       },
       {
         q: "What January 2026 price and HOA range was published for Sun City Anthem?",
@@ -87,11 +87,11 @@ export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
     ],
   },
   "/55-plus-communities/trilogy-summerlin": {
-    h2: "Trilogy clubhouse, spa, and Shea rows — 12–18 minutes from the office",
+    h2: "Trilogy clubhouse, spa, and Shea rows",
     items: [
       {
-        q: "How far is the Trilogy clubhouse from our office?",
-        a: "Trilogy at Summerlin is 12–18 minutes from our office. Clubhouse, spa, and Shea Homes plan rows sit on the same west-valley side as the office — no Henderson freeway tax. Call (702) 500-1955.",
+        q: "Where is the Trilogy clubhouse?",
+        a: "Trilogy at Summerlin is on the west side of the valley. Clubhouse, spa, and Shea Homes plan rows can be toured without a Henderson freeway drive. Call (702) 500-1955.",
       },
       {
         q: "What January 2026 price and HOA range was published for Trilogy?",
@@ -112,7 +112,7 @@ export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
     items: [
       {
         q: "Do Heritage showings start with a gate list from our office?",
-        a: "Yes. Heritage at Stonebridge is 12–18 minutes from the GBP office. We put you on the guest list from our office so arrival is not improvised. Call (702) 500-1955.",
+        a: "Yes. We put you on the guest list from our office so arrival is not improvised. Call (702) 500-1955.",
       },
       {
         q: "What January 2026 price and HOA range was published for Heritage at Stonebridge?",
@@ -145,7 +145,7 @@ export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
       },
       {
         q: "Do we tour Solera with Sun City Anthem the same Henderson afternoon?",
-        a: "Only if that is the brief. Solera is toured with nearby Anthem parks as a 30–35 minute block from our office. We do not hopscotch the whole valley. Call (702) 500-1955.",
+        a: "Only if that is the brief. Solera is toured with nearby Anthem parks as one block. We do not hopscotch the whole valley. Call (702) 500-1955.",
       },
     ],
   },
@@ -153,8 +153,8 @@ export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
     h2: "Aliante rec, 18-hole course, Craig Road — a north 55+ FAQ",
     items: [
       {
-        q: "Is Sun City Aliante sequenced as a north loop from our office?",
-        a: "Yes. Sun City Aliante is 20–25 minutes from our office. The golf course and rec campus sit next to Aliante retail for a compact north tour. Call (702) 500-1955.",
+        q: "Is Sun City Aliante toured as its own north loop?",
+        a: "Yes. The golf course and rec campus sit next to Aliante retail for a compact north tour. Call (702) 500-1955.",
       },
       {
         q: "What January 2026 price and HOA range was published for Sun City Aliante?",
@@ -175,7 +175,7 @@ export const fiftyFiveFaqs: Record<string, FiftyFiveFaqCopy> = {
     items: [
       {
         q: "Why is Del Webb at Lake Las Vegas an east-Henderson half day?",
-        a: "It is 35–45 minutes from the office pin. Lake-adjacent plans and Reflection Bay golf are blocked as an east-Henderson half day so you are not mixing Summerlin 55+ into the same morning. Call (702) 500-1955.",
+        a: "Lake-adjacent plans and Reflection Bay golf are blocked as an east-Henderson half day so you are not mixing Summerlin 55+ into the same morning. Call (702) 500-1955.",
       },
       {
         q: "What January 2026 price and HOA range was published for Del Webb at Lake Las Vegas?",

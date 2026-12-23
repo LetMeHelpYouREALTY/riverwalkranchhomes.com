@@ -36,7 +36,7 @@ const byPath: Record<string, PlaceDrive> = {
   "/neighborhoods/centennial-hills": {
     place: "Centennial Hills",
     driveMinutes: "15–20 minutes via US-95",
-    note: "Mountain-view streets near Floyd Lamb Park are a short hop from the office pin.",
+    note: "Mountain-view streets near Floyd Lamb Park fit the same northwest loop.",
   },
   "/neighborhoods/green-valley": {
     place: "Green Valley",
@@ -114,8 +114,8 @@ const byPath: Record<string, PlaceDrive> = {
     note: "Walk-ins during posted hours are welcome; Calendly showings can start here and continue to the property.",
   },
   "/google-business": {
-    place: "the Google Business Profile address",
-    driveMinutes: "this is the Maps pin",
+    place: "contacting Dr. Jan Duffy",
+    driveMinutes: "by phone",
     note: "Call or text (702) 500-1955 for a same-day reply.",
   },
   "/faq": {
@@ -251,12 +251,9 @@ export default function OfficeProximity({ path }: OfficeProximityProps) {
   return (
     <aside className="max-w-4xl mx-auto mb-16 rounded-xl border border-slate-200 bg-slate-50 p-6 md:p-8">
       <h2 className="text-2xl font-bold text-slate-900 mb-3">
-        Typical drive time to {row.place}
+        Plan your visit: {row.place}
       </h2>
-      <p className="text-slate-700 mb-4">
-        Typical drive to {row.place} is {row.driveMinutes}.{" "}
-        {row.note}
-      </p>
+      <p className="text-slate-700 mb-4">{row.note}</p>
       <p className="text-sm text-slate-600 mb-4">
         Office: {officePhone.display}. Call or text{" "}
         {ctaPhone.display}. Hours: Mon–Fri 9am–6pm, Sat 10am–4pm, Sunday by

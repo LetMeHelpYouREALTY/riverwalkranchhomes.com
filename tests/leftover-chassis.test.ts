@@ -199,7 +199,7 @@ const pages: { file: string; needles: string[]; banned: string[] }[] = [
   {
     file: "app/about/page.tsx",
     needles: [
-      "commute minutes from our office",
+      "commute times",
       '<LeftoverBand path="/about" />',
       '<LeftoverBand path="/about" slot={1} />',
     ],
@@ -585,7 +585,7 @@ const pages: { file: string; needles: string[]; banned: string[] }[] = [
     needles: [
       '<LeftoverBand path="/55-plus-communities/heritage-stonebridge" />',
       "1,100+ Homes, $175–$220 HOA, $400K–$750K Band",
-      "Downtown Summerlin retail, 12–18 minutes",
+      "Downtown Summerlin retail nearby",
     ],
     banned: [
       ">About Heritage at Stonebridge<",
@@ -598,7 +598,7 @@ const pages: { file: string; needles: string[]; banned: string[] }[] = [
     needles: [
       '<LeftoverBand path="/55-plus-communities/solera-anthem" />',
       "1,200+ Homes, $170–$210 HOA, $380K–$650K Band",
-      "Anthem parks, staffed gate, 30–35 minutes from our office",
+      "Anthem parks and staffed gate",
     ],
     banned: [
       ">About Solera at Anthem<",

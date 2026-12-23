@@ -43,7 +43,7 @@ export default function InspiradaPage() {
             <HeadingPhoto path="/neighborhoods/inspirada" />
 
             <p className="text-xl text-slate-600">
-              2,000-acre Henderson campus, 30–40 minutes from our office. $525K
+              2,000-acre Henderson campus. $525K
               median, 23 DOM, 98 listings (January 2026) with{" "}
               Dr. Jan Duffy.
             </p>

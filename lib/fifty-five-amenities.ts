@@ -37,7 +37,7 @@ export const fiftyFiveAmenities: Record<string, FiftyFiveAmenityCopy> = {
   },
   "/55-plus-communities/sun-city-summerlin": {
     h2: "Highland Falls, Palm Valley, Eagle Crest — three courses, four rec buildings",
-    body: "We pick one rec building and one course per visit so you are not touring 7,700 homes in a blur. Our office is 10–15 minutes.",
+    body: "We pick one rec building and one course per visit so you are not touring 7,700 homes in a blur.",
     pins: [
       {
         name: "Mountain Shadows Recreation Center",
@@ -55,7 +55,7 @@ export const fiftyFiveAmenities: Record<string, FiftyFiveAmenityCopy> = {
   },
   "/55-plus-communities/sun-city-anthem": {
     h2: "Anthem Center first — 64,000 sq ft before any Henderson golf add-on",
-    body: "30–35 minutes from our office. Anthem Center is the indoor/outdoor rec campus. Golf is a second pin, not the H2.",
+    body: "Anthem Center is the indoor/outdoor rec campus. Golf is a second pin, not the H2.",
     pins: [
       {
         name: "Anthem Center",
@@ -73,7 +73,7 @@ export const fiftyFiveAmenities: Record<string, FiftyFiveAmenityCopy> = {
   },
   "/55-plus-communities/trilogy-summerlin": {
     h2: "Club restaurant, spa, then the pool terrace — Trilogy rec in one west stop",
-    body: "Trilogy sits in Summerlin, 10–20 minutes from our office. Rec is clubhouse-scale, not a four-building Sun City campus.",
+    body: "Trilogy sits in Summerlin. Rec is clubhouse-scale, not a four-building Sun City campus.",
     pins: [
       {
         name: "On-site restaurant",
@@ -127,7 +127,7 @@ export const fiftyFiveAmenities: Record<string, FiftyFiveAmenityCopy> = {
   },
   "/55-plus-communities/sun-city-aliante": {
     h2: "Aliante rec and golf, then Craig Road — North Las Vegas 55+ pins",
-    body: "Not a Summerlin rec day. Aliante rec sits with desert-hills golf. Our office is a west-valley start; we drive northwest as its own loop.",
+    body: "Not a Summerlin rec day. Aliante rec sits with desert-hills golf.",
     pins: [
       {
         name: "Sun City Aliante recreation",

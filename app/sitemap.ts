@@ -43,11 +43,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
     },
     {
-      url: `${baseUrl}/google-business`,
-      priority: 0.9,
-      changeFrequency: "monthly" as const,
-    },
-    {
       url: `${baseUrl}/security-policy`,
       priority: 0.3,
       changeFrequency: "yearly" as const,

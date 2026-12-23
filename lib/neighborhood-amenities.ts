@@ -27,7 +27,7 @@ export const neighborhoodAmenities: Record<string, NeighborhoodAmenityCopy> = {
     pins: [
       {
         name: "Downtown Summerlin",
-        note: "10–15 minutes from our office. Apple, Nordstrom, and the movie house on the same west loop as The Trails.",
+        note: "Apple, Nordstrom, and the movie house on the same west loop as The Trails.",
       },
       {
         name: "The District at Green Valley Ranch",
@@ -45,7 +45,7 @@ export const neighborhoodAmenities: Record<string, NeighborhoodAmenityCopy> = {
     pins: [
       {
         name: "Downtown Summerlin",
-        note: "125+ stores on the Howard Hughes town center. 10–15 minutes from our office. We park once and walk Apple to the cinema.",
+        note: "125+ stores on the Howard Hughes town center. We park once and walk Apple to the cinema.",
       },
       {
         name: "Boca Park",
@@ -67,7 +67,7 @@ export const neighborhoodAmenities: Record<string, NeighborhoodAmenityCopy> = {
       },
       {
         name: "Downtown Summerlin",
-        note: "High-end retail after the gate. Same west-valley clock as our office — 15–20 minutes from The Ridges streets.",
+        note: "High-end retail after the gate. 15–20 minutes from The Ridges streets.",
       },
       {
         name: "Henderson Executive Airport",
@@ -121,7 +121,7 @@ export const neighborhoodAmenities: Record<string, NeighborhoodAmenityCopy> = {
       },
       {
         name: "Centennial Hills Hospital",
-        note: "Full-service hospital and ER on the US-95 corridor. Our office is a separate west-valley start — we do not pretend it is next door.",
+        note: "Full-service hospital and ER on the US-95 corridor.",
       },
       {
         name: "Centennial Center retail",
@@ -135,7 +135,7 @@ export const neighborhoodAmenities: Record<string, NeighborhoodAmenityCopy> = {
     pins: [
       {
         name: "The District at Green Valley Ranch",
-        note: "Outdoor shops, GVR, cinema. 25–35 minutes from our office via I-215 east.",
+        note: "Outdoor shops, GVR, cinema.",
       },
       {
         name: "Whitney Mesa Recreation Area",
@@ -149,7 +149,7 @@ export const neighborhoodAmenities: Record<string, NeighborhoodAmenityCopy> = {
   },
   "/neighborhoods/henderson": {
     h3: "Water Street, St. Rose Siena, then Galleria — city pins, not a village clone",
-    body: "Henderson is 25–35 minutes from our office. We pick two villages plus one civic pin so you are not listing every mall.",
+    body: "We pick two villages plus one civic pin so you are not listing every mall.",
     pins: [
       {
         name: "Water Street District",

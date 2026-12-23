@@ -243,8 +243,6 @@ export function generateLocalBusinessSchema(
     name: businessInfo.name,
     image: [
       `${origin}/images/dr-jan-duffy.jpg`,
-      `${origin}/images/hero/office-lake-mead-blvd.jpg`,
-      `${origin}/images/hero/west-las-vegas-office-exterior.jpg`,
     ],
     logo: `${origin}/images/dr-jan-duffy.jpg`,
     url: origin,
