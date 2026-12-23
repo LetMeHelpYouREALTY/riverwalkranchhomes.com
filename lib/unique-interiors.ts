@@ -18,6 +18,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     body: "From our office we typically start in The Trails or Pueblo, then loop Red Rock Country Club if the budget includes golf-course streets. Palo Verde High School commute minutes are mapped to each listing before we leave the office.",
     facts: [
       "150+ parks and 150+ miles of trails inside the Howard Hughes villages",
+      "Red Rock trailheads and Palo Verde High School on the same west loop",
       "Median about $625,000 (January 2026); The Ridges and RCC list much higher",
     ],
     h3: "Red Rock trailheads and named campuses on the same loop",
@@ -102,6 +103,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     facts: [
       "Nevada's second-largest city; 60+ parks and 15–25 minute Strip drives by village",
       "Coronado High School commute is a common Henderson comparison",
+      "Two contrasting villages per east run, not every mall",
     ],
     h3: "Which Henderson village first",
     h3Body:
@@ -341,6 +343,7 @@ export const uniqueInteriors: Record<string, UniqueInteriorCopy> = {
     facts: [
       "Named campuses and commute minutes, not school ratings as slogans",
       "Call (702) 500-1955 to start",
+      "RealScout does the live MLS matching",
     ],
     h3: "Keys-on-the-counter is the last step, not the first",
     h3Body:
