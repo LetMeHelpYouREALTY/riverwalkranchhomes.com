@@ -146,8 +146,8 @@ export default function GoogleBusinessPage() {
                       />
                     ))}
                   </div>
-                  <p className="text-3xl font-bold mb-2">5.0 / 5.0</p>
-                  <p className="text-blue-200 mb-6">50 Realtor.com Reviews</p>
+                  <p className="text-3xl font-bold mb-2">4.9 / 5.0</p>
+                  <p className="text-blue-200 mb-6">51 Realtor.com Reviews (December 2026)</p>
                   <CtaActions variant="onDark" />
                 </div>
               </div>

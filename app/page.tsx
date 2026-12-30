@@ -78,9 +78,9 @@ export default async function Home() {
             </div>
             <div className="flex items-center gap-2">
               <span className="font-semibold text-white tabular-nums">
-                5.0★
+                4.9★
               </span>
-              <span>Client Rating</span>
+              <span>Realtor.com (51 reviews, December 2026)</span>
             </div>
           </div>
           <div className="mt-8">
